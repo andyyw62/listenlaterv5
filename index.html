@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#121414"><meta name="referrer" content="no-referrer"><title>Listen Later — V6</title><style>:root{color-scheme:dark;--bg:#101211;--panel:#191c1a;--panel2:#202420;--line:#313632;--text:#f5f6f1;--muted:#a1ab9f;--accent:#d8fc74;--accent2:#94c5c4;--radius:16px;font-family:Inter,Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;transition:background .15s,transform .15s}button:disabled{opacity:.5;cursor:not-allowed}button:hover:not(:disabled){filter:brightness(1.07)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}a{color:var(--accent);text-decoration:none}h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4vw,52px);letter-spacing:-2px;line-height:1.03}h2{font-size:22px;letter-spacing:-.5px}h3{font-size:16px}p{line-height:1.55;color:var(--muted)}small,.muted{color:var(--muted)}.shell{display:grid;grid-template-columns:228px 1fr;min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;background:#151816;border-right:1px solid var(--line);padding:24px 16px;display:flex;flex-direction:column;gap:24px}.brand{font-weight:900;letter-spacing:-1.3px;font-size:23px;display:flex;align-items:center;gap:10px}.logo{width:31px;height:31px;border-radius:50%;border:3px solid var(--accent);position:relative;display:inline-block;flex-shrink:0}.logo:after{content:"";position:absolute;inset:7px;border:2px solid var(--accent);border-radius:50%}.nav{display:flex;flex-direction:column;gap:5px}.nav button{background:transparent;color:var(--muted);text-align:left;border-radius:9px;padding:11px 12px;display:flex;align-items:center;gap:12px}.nav button.active{background:var(--panel2);color:var(--accent);font-weight:700}.nav .ico{width:18px;text-align:center;font-size:17px}.spacer{flex:1}.profile-nav{border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;justify-content:space-between}.avatar{height:36px;width:36px;border-radius:50%;background:#42503a;color:var(--accent);display:grid;place-items:center;font-weight:800;flex-shrink:0}.main{min-width:0;padding:26px 35px 60px;max-width:1750px;width:100%;margin:auto;align-self:start}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:28px}.top .search{max-width:370px;width:100%}.btn{padding:10px 16px;border-radius:9px;color:var(--text);background:var(--panel2);border:1px solid var(--line);font-weight:600;white-space:nowrap}.btn.primary{background:var(--accent);color:#171d12;border-color:var(--accent)}.btn.danger{color:#ffb7b7}.btn.small{padding:7px 11px;font-size:12px}.btn.active{border-color:var(--accent);color:var(--accent)}.ghost{background:transparent;color:var(--muted);padding:6px 8px;border-radius:8px}.hero{position:relative;padding:35px;border:1px solid #404d36;background:radial-gradient(ellipse at top right,#43553d 0%,#222d24 36%,#171c18 75%);border-radius:22px;min-height:220px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;overflow:hidden}.hero:after{content:"";position:absolute;right:-60px;top:-140px;width:390px;height:390px;border-radius:50%;border:1px solid #73836366;box-shadow:0 0 0 23px #73836322,0 0 0 47px #73836333,0 0 0 72px #73836322,0 0 0 98px #73836322;pointer-events:none}.hero>*{position:relative;z-index:1;max-width:78%}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.stat{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);min-width:0}.stat strong{font-size:28px;letter-spacing:-1px;display:block;margin:6px 0}.section{margin-top:31px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:13px}.section-head p{font-size:13px;margin-top:4px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:14px}.album{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:11px;min-width:0;text-align:left;color:inherit}.art{width:100%;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#36483b,#182720);border-radius:8px;margin-bottom:10px;color:#9eb0a7;font-size:35px}.art img{width:100%;height:100%;object-fit:cover}.album h3,.album p{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.album h3{font-size:14px;margin:6px 0 3px}.album p{font-size:12px}.album .meta{display:flex;align-items:center;justify-content:space-between;margin-top:9px;gap:4px;font-size:11px}.chip{display:inline-flex;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;align-items:center;border:1px solid #465145;color:#bfccbd;background:#252e25;padding:4px 8px;border-radius:20px;font-size:11px}.chip.good{color:var(--accent);border-color:#637c37}.panel{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:var(--radius);min-width:0}.columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row{display:flex;align-items:center;gap:10px}.wrap{flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:12px}.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.field{display:grid;gap:6px;font-size:12px;color:var(--muted);font-weight:600}.field span{color:var(--muted)}input,select,textarea{width:100%;border:1px solid #3d453e;background:#161a17;color:var(--text);border-radius:9px;padding:10px 11px;min-width:0}textarea{resize:vertical;min-height:72px}input[type=checkbox]{width:auto;accent-color:var(--accent)}.filters input{width:230px}.filters select{width:auto;max-width:190px}.list{border:1px solid var(--line);border-radius:12px;overflow:hidden}.list-row{padding:12px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);background:var(--panel);min-width:0}.list-row:last-child{border-bottom:0}.thumb{width:45px;height:45px;aspect-ratio:1;flex-shrink:0;margin:0;border-radius:5px;font-size:20px}.list-info{flex:1;min-width:0}.list-info p{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.list-info strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.progress{height:6px;border-radius:8px;background:#343c34;overflow:hidden;margin:9px 0}.progress>span{height:100%;display:block;background:var(--accent);border-radius:8px}.bar-line{display:grid;grid-template-columns:120px 1fr 30px;gap:12px;align-items:center;margin:8px 0;font-size:12px}.empty{border:1px dashed var(--line);border-radius:15px;padding:28px;text-align:center;color:var(--muted)}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{min-height:100px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px;text-align:left;color:var(--text)}.day .event{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--accent);font-size:11px;margin-top:5px}.day.out{opacity:.35}.day.today{border-color:var(--accent)}.map{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:24px;background:radial-gradient(#263b28,#191d19);border:1px solid var(--line);border-radius:16px}.node{padding:12px 15px;background:#344634;border:1px solid #55704c;border-radius:24px;color:var(--text)}.node.main-node{background:var(--accent);color:#16200f;font-weight:800}.auth{min-height:100vh;display:grid;grid-template-columns:1fr minmax(350px,520px);align-items:center;gap:40px;padding:8vw;max-width:1500px;margin:auto}.auth-hero h1{font-size:clamp(50px,7vw,90px);letter-spacing:-5px;margin:20px 0}.auth-hero p{font-size:18px;max-width:540px}.auth .panel{padding:30px}.auth .brand{margin-bottom:16px}.notice{padding:10px 12px;border-radius:9px;background:#29322a;color:#cbd6c9;font-size:13px;line-height:1.5}.error{color:#ffb4b4}dialog{background:var(--panel);border:1px solid #4a5747;border-radius:16px;color:var(--text);max-height:90vh;max-width:calc(100% - 20px);width:760px;padding:25px;overflow:auto}dialog::backdrop{background:#000a}.form-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:18px 0}.full{grid-column:1/-1}.detail-header{display:flex;gap:18px;align-items:center}.detail-header .art{width:105px;margin:0;flex-shrink:0}.detail-header h2{font-size:26px}.toast{position:fixed}#toast{position:fixed;bottom:24px;right:24px;z-index:99;background:#e0f8b6;color:#1e2916;padding:13px 17px;border-radius:10px;max-width:calc(100% - 48px);box-shadow:0 12px 40px #0006;display:none}#toast.show{display:block}.mobile-nav{display:none}.table-head{display:grid;grid-template-columns:1fr 100px 110px 100px;gap:10px;padding:10px 12px;color:var(--muted);font-size:12px}.pill{color:var(--accent);font-size:12px}.mini-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.metric{font-size:13px}.form-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:15px}.calendar-summary{margin-top:14px}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px)}@media(max-width:1020px){.shell{grid-template-columns:175px 1fr}.sidebar{padding:18px 12px}.main{padding:23px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}.columns{grid-template-columns:1fr}.auth{padding:6vw;gap:20px}}@media(max-width:700px){.shell{display:block}.sidebar{position:static;height:auto;flex-direction:row;align-items:center;justify-content:space-between;padding:14px;border-bottom:1px solid var(--line);border-right:0}.sidebar .nav,.sidebar .spacer,.sidebar>.text-label{display:none}.profile-nav{border:0;padding:0}.profile-nav .name{display:none}.brand{font-size:20px}.mobile-nav{display:flex;overflow:auto;gap:6px;padding:8px 12px;border-bottom:1px solid var(--line);background:#151816}.mobile-nav button{white-space:nowrap}.main{padding:16px}.top{margin-bottom:16px}.top .search{max-width:none}.hero{padding:24px;min-height:190px}.hero>*{max-width:100%}.hero:after{opacity:.35}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:24px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.auth{display:flex;flex-direction:column;align-items:stretch;padding:22px;gap:20px}.auth-hero h1{font-size:48px;letter-spacing:-2px}.auth-hero p{font-size:14px}.form-grid{grid-template-columns:repeat(2,1fr)}.day{min-height:70px;padding:4px;font-size:11px}.day .event{font-size:9px}.calendar{gap:2px}.list-row .hide-mobile{display:none}.hero h1{font-size:34px}.table-head{display:none}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#121414"><meta name="referrer" content="no-referrer"><title>Listen Later — V6.2</title><style>:root{color-scheme:dark;--bg:#101211;--panel:#191c1a;--panel2:#202420;--line:#313632;--text:#f5f6f1;--muted:#a1ab9f;--accent:#d8fc74;--accent2:#94c5c4;--radius:16px;font-family:Inter,Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;transition:background .15s,transform .15s}button:disabled{opacity:.5;cursor:not-allowed}button:hover:not(:disabled){filter:brightness(1.07)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}a{color:var(--accent);text-decoration:none}h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4vw,52px);letter-spacing:-2px;line-height:1.03}h2{font-size:22px;letter-spacing:-.5px}h3{font-size:16px}p{line-height:1.55;color:var(--muted)}small,.muted{color:var(--muted)}.shell{display:grid;grid-template-columns:228px 1fr;min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;background:#151816;border-right:1px solid var(--line);padding:24px 16px;display:flex;flex-direction:column;gap:24px}.brand{font-weight:900;letter-spacing:-1.3px;font-size:23px;display:flex;align-items:center;gap:10px}.logo{width:31px;height:31px;border-radius:50%;border:3px solid var(--accent);position:relative;display:inline-block;flex-shrink:0}.logo:after{content:"";position:absolute;inset:7px;border:2px solid var(--accent);border-radius:50%}.nav{display:flex;flex-direction:column;gap:5px}.nav button{background:transparent;color:var(--muted);text-align:left;border-radius:9px;padding:11px 12px;display:flex;align-items:center;gap:12px}.nav button.active{background:var(--panel2);color:var(--accent);font-weight:700}.nav .ico{width:18px;text-align:center;font-size:17px}.spacer{flex:1}.profile-nav{border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;justify-content:space-between}.avatar{height:36px;width:36px;border-radius:50%;background:#42503a;color:var(--accent);display:grid;place-items:center;font-weight:800;flex-shrink:0}.main{min-width:0;padding:26px 35px 60px;max-width:1750px;width:100%;margin:auto;align-self:start}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:28px}.top .search{max-width:370px;width:100%}.btn{padding:10px 16px;border-radius:9px;color:var(--text);background:var(--panel2);border:1px solid var(--line);font-weight:600;white-space:nowrap}.btn.primary{background:var(--accent);color:#171d12;border-color:var(--accent)}.btn.danger{color:#ffb7b7}.btn.small{padding:7px 11px;font-size:12px}.btn.active{border-color:var(--accent);color:var(--accent)}.ghost{background:transparent;color:var(--muted);padding:6px 8px;border-radius:8px}.hero{position:relative;padding:35px;border:1px solid #404d36;background:radial-gradient(ellipse at top right,#43553d 0%,#222d24 36%,#171c18 75%);border-radius:22px;min-height:220px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;overflow:hidden}.hero:after{content:"";position:absolute;right:-60px;top:-140px;width:390px;height:390px;border-radius:50%;border:1px solid #73836366;box-shadow:0 0 0 23px #73836322,0 0 0 47px #73836333,0 0 0 72px #73836322,0 0 0 98px #73836322;pointer-events:none}.hero>*{position:relative;z-index:1;max-width:78%}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.stat{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);min-width:0}.stat strong{font-size:28px;letter-spacing:-1px;display:block;margin:6px 0}.section{margin-top:31px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:13px}.section-head p{font-size:13px;margin-top:4px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:14px}.album{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:11px;min-width:0;text-align:left;color:inherit}.art{width:100%;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#36483b,#182720);border-radius:8px;margin-bottom:10px;color:#9eb0a7;font-size:35px}.art img{width:100%;height:100%;object-fit:cover}.album h3,.album p{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.album h3{font-size:14px;margin:6px 0 3px}.album p{font-size:12px}.album .meta{display:flex;align-items:center;justify-content:space-between;margin-top:9px;gap:4px;font-size:11px}.chip{display:inline-flex;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;align-items:center;border:1px solid #465145;color:#bfccbd;background:#252e25;padding:4px 8px;border-radius:20px;font-size:11px}.chip.good{color:var(--accent);border-color:#637c37}.panel{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:var(--radius);min-width:0}.columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row{display:flex;align-items:center;gap:10px}.wrap{flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:12px}.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.field{display:grid;gap:6px;font-size:12px;color:var(--muted);font-weight:600}.field span{color:var(--muted)}input,select,textarea{width:100%;border:1px solid #3d453e;background:#161a17;color:var(--text);border-radius:9px;padding:10px 11px;min-width:0}textarea{resize:vertical;min-height:72px}input[type=checkbox]{width:auto;accent-color:var(--accent)}.filters input{width:230px}.filters select{width:auto;max-width:190px}.list{border:1px solid var(--line);border-radius:12px;overflow:hidden}.list-row{padding:12px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);background:var(--panel);min-width:0}.list-row:last-child{border-bottom:0}.thumb{width:45px;height:45px;aspect-ratio:1;flex-shrink:0;margin:0;border-radius:5px;font-size:20px}.list-info{flex:1;min-width:0}.list-info p{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.list-info strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.progress{height:6px;border-radius:8px;background:#343c34;overflow:hidden;margin:9px 0}.progress>span{height:100%;display:block;background:var(--accent);border-radius:8px}.bar-line{display:grid;grid-template-columns:120px 1fr 30px;gap:12px;align-items:center;margin:8px 0;font-size:12px}.empty{border:1px dashed var(--line);border-radius:15px;padding:28px;text-align:center;color:var(--muted)}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{min-height:100px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px;text-align:left;color:var(--text)}.day .event{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--accent);font-size:11px;margin-top:5px}.day.out{opacity:.35}.day.today{border-color:var(--accent)}.map{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:24px;background:radial-gradient(#263b28,#191d19);border:1px solid var(--line);border-radius:16px}.node{padding:12px 15px;background:#344634;border:1px solid #55704c;border-radius:24px;color:var(--text)}.node.main-node{background:var(--accent);color:#16200f;font-weight:800}.auth{min-height:100vh;display:grid;grid-template-columns:1fr minmax(350px,520px);align-items:center;gap:40px;padding:8vw;max-width:1500px;margin:auto}.auth-hero h1{font-size:clamp(50px,7vw,90px);letter-spacing:-5px;margin:20px 0}.auth-hero p{font-size:18px;max-width:540px}.auth .panel{padding:30px}.auth .brand{margin-bottom:16px}.notice{padding:10px 12px;border-radius:9px;background:#29322a;color:#cbd6c9;font-size:13px;line-height:1.5}.error{color:#ffb4b4}dialog{background:var(--panel);border:1px solid #4a5747;border-radius:16px;color:var(--text);max-height:90vh;max-width:calc(100% - 20px);width:760px;padding:25px;overflow:auto}dialog::backdrop{background:#000a}.form-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:18px 0}.full{grid-column:1/-1}.detail-header{display:flex;gap:18px;align-items:center}.detail-header .art{width:105px;margin:0;flex-shrink:0}.detail-header h2{font-size:26px}.toast{position:fixed}#toast{position:fixed;bottom:24px;right:24px;z-index:99;background:#e0f8b6;color:#1e2916;padding:13px 17px;border-radius:10px;max-width:calc(100% - 48px);box-shadow:0 12px 40px #0006;display:none}#toast.show{display:block}.mobile-nav{display:none}.table-head{display:grid;grid-template-columns:1fr 100px 110px 100px;gap:10px;padding:10px 12px;color:var(--muted);font-size:12px}.pill{color:var(--accent);font-size:12px}.mini-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.metric{font-size:13px}.form-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:15px}.calendar-summary{margin-top:14px}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px)}@media(max-width:1020px){.shell{grid-template-columns:175px 1fr}.sidebar{padding:18px 12px}.main{padding:23px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}.columns{grid-template-columns:1fr}.auth{padding:6vw;gap:20px}}@media(max-width:700px){.shell{display:block}.sidebar{position:static;height:auto;flex-direction:row;align-items:center;justify-content:space-between;padding:14px;border-bottom:1px solid var(--line);border-right:0}.sidebar .nav,.sidebar .spacer,.sidebar>.text-label{display:none}.profile-nav{border:0;padding:0}.profile-nav .name{display:none}.brand{font-size:20px}.mobile-nav{display:flex;overflow:auto;gap:6px;padding:8px 12px;border-bottom:1px solid var(--line);background:#151816}.mobile-nav button{white-space:nowrap}.main{padding:16px}.top{margin-bottom:16px}.top .search{max-width:none}.hero{padding:24px;min-height:190px}.hero>*{max-width:100%}.hero:after{opacity:.35}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:24px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.auth{display:flex;flex-direction:column;align-items:stretch;padding:22px;gap:20px}.auth-hero h1{font-size:48px;letter-spacing:-2px}.auth-hero p{font-size:14px}.form-grid{grid-template-columns:repeat(2,1fr)}.day{min-height:70px;padding:4px;font-size:11px}.day .event{font-size:9px}.calendar{gap:2px}.list-row .hide-mobile{display:none}.hero h1{font-size:34px}.table-head{display:none}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 /* Single-user edition refinements */
 .profile-nav .name{min-width:0}.profile-nav .name strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nav button{font-size:15px}.profile-nav .avatar{background:#354b36}.album p{font-size:13px}.section-head p{font-size:14px}.field{font-size:13px}.btn.small{font-size:13px}.hero{min-height:235px}.pill{font-size:10px;letter-spacing:0;border:1px solid #4f6543;border-radius:100px;padding:4px 7px}.brand{flex-wrap:wrap;font-size:21px}.brand .pill{margin-left:40px;margin-top:-8px}.sidebar{width:100%}.sidebar .profile-nav{justify-content:start}.brand .logo{display:inline-block}@media(max-width:700px){.brand .pill{margin:0}.hero{min-height:190px}.sidebar .brand{flex-wrap:nowrap}}
@@ -32,15 +32,6 @@
 .v55-artist-choice{display:flex;flex-direction:column;gap:5px}.v55-artist-choice .v5-artist-card{flex:1}.v55-portrait{width:154px;max-width:33%;flex-shrink:0}.v5-artist-hero .v55-portrait .v5-art{width:100%;max-width:100%;border-radius:12px}.v55-portrait .v55-spotify{margin-top:8px;padding-left:0}
 
 .v55-song-source{max-width:124px;flex-shrink:0}.v55-song-source .v53-store,.v55-song-source .v55-spotify{margin:0}.v55-song-source .v53-store img{height:30px}.v55-song-source:empty{display:none}@media(max-width:600px){.v55-song-source{max-width:105px}.v55-song-source .v53-store{max-width:100%}}
-</style><style>
-.batchList{max-height:43dvh;overflow:auto;margin:12px 0;border-block:1px solid var(--line)}
-.batchList label{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:12px;padding:12px 8px;border-radius:10px;cursor:pointer;color:var(--text);overflow-wrap:anywhere}
-.batchList label:hover{background:var(--panel2)}
-.batchList label:has(:checked){background:#dfff8315}
-.batchList input{width:19px;height:19px;accent-color:var(--accent);margin:0}
-.batchList small{display:block;color:var(--muted);font-size:12px}
-.batchList label:has(:checked) strong,#batchCount{color:var(--accent)}
-#batchCount{margin:10px 0;font-weight:600}
 </style><style>.v5-sidebar{overflow:auto}
 .six-tabs{flex-wrap:wrap;gap:6px;margin:20px 0}
 .six{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
@@ -68,6 +59,120 @@
 .six-recap h2{font-size:clamp(26px,5vw,62px);line-height:1.1;margin:14px 0;color:#e3ff86;max-width:82%;letter-spacing:-.04em}
 .six-recap p{color:white;font-weight:650;letter-spacing:.04em}
 @media(max-width:640px){.six-row{gap:8px;padding:9px}.six-row>progress{max-width:32%}.six-row .v5-art{width:40px;height:40px}.six-pick{flex-direction:column;align-items:start}.six-pick>.v5-art{width:100%}.v5-mobile{justify-content:flex-start}.v5-mobile button{flex:1 0 56px}}
+</style><style>
+/* Album tournament */
+.br-setup{background:linear-gradient(122deg,#252e36,#1d232d 65%);border:1px solid #384456;border-radius:15px;padding:18px}
+.br-title,.br-moves,.br-status,.br-winner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.br-title>div{flex:1 1 280px}
+.br-setup p,.br-status,.br-run small,.br-choices small{color:var(--muted);font-size:13px}
+.br-setup p{margin:5px 0 0}
+.br-setup #br-estimate{font-size:12px;margin-top:9px}
+.br-setup .br-details{margin:12px 0 0}
+.br-details{margin:16px 0 0;border-top:1px solid #364151;padding:11px 0 0;min-width:0}
+.br-details summary{cursor:pointer;font-weight:650;color:#eee;font-size:14px}
+.br-details summary span{font-size:12px;margin-left:6px;font-weight:500;color:var(--accent)}
+.br-details>.v5-actions{margin:12px 0 5px}
+.br-choices,.br-history{overflow:auto;max-height:300px}
+.br-choices label{display:flex;cursor:pointer;align-items:center;gap:12px;padding:8px 4px;color:var(--text)}
+.br-choices input{width:18px;height:18px;flex:none;accent-color:var(--accent)}
+.br-choices small,.br-results small{display:block;font-size:12px}
+.br-switch .six-fields{margin:2px 0;max-width:390px}
+.br-run{scroll-margin-top:88px;outline:none;min-width:0}
+.br-run h2{margin:5px 0 2px;letter-spacing:-.03em;font-size:clamp(24px,3.1vw,36px)}
+.br-run .br-kicker,.br-winner small{text-transform:uppercase;font-weight:740;letter-spacing:.12em;color:var(--accent);font-size:11px}
+.br-read{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.br-status{margin:16px 0 7px;font-size:12px;gap:6px}
+.br-status span:first-child{font-weight:640;color:var(--text)}
+.br-track{height:5px;overflow:hidden;background:#343d4d;border-radius:30px}
+.br-track i{height:100%;display:block;background:var(--accent)}
+.br-duel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:relative;gap:16px;margin:20px auto 14px;max-width:740px}
+.br-duel button{display:grid;grid-template-rows:auto 1fr auto auto;align-items:start;gap:8px;border-radius:18px;min-width:0;background:#11151d;border:1px solid #3b4556;padding:clamp(10px,2vw,18px);color:var(--text);text-align:left;cursor:pointer;overflow-wrap:anywhere;touch-action:manipulation}
+.br-duel .v5-art{width:100%;max-width:min(100%,32vh);margin:0 auto 4px;aspect-ratio:1;border-radius:12px}
+.br-duel button>strong{font-size:clamp(15px,2vw,22px);line-height:1.15}
+.br-duel button>span{background:#2a313d;color:var(--text);font-weight:680;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:9px}
+.br-duel kbd{border:1px solid currentColor;border-radius:5px;font-size:11px;padding:1px 5px}
+.br-duel>b{position:absolute;left:50%;top:37%;transform:translate(-50%,-50%);background:#11151d;border:1px solid #535d6d;color:var(--accent);font-size:12px;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;pointer-events:none}
+.br-duel button:focus-visible{outline:2px solid var(--accent)}
+@media(hover:hover){.br-duel button:hover{border-color:var(--accent);background:#1c2324}.br-duel button:hover>span{background:var(--accent);color:#161b14}}
+.br-moves{max-width:740px;margin:10px auto 0}
+.br-winner{background:linear-gradient(125deg,#2d392e,#242e3e);border-radius:14px;padding:17px;margin:15px 0 10px}
+.br-winner>div:not(.v5-art){flex:1;min-width:95px}
+.br-winner h3,.br-list-title{font-size:18px;line-height:1.28}
+.br-list-title{margin:18px 0 8px}
+.br-results{list-style:none;padding:0;margin:0 0 15px}
+.br-results li{display:flex;align-items:center;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+.br-results b{width:2.3ch;text-align:center;color:var(--accent);font-variant-numeric:tabular-nums}
+.br-results .v5-art.thumb{width:42px;height:42px}
+.br-tree{overflow:auto;display:flex;max-height:410px;padding:10px 0;gap:24px}
+.br-round{flex:0 0 175px;display:flex;flex-direction:column}
+.br-round>b{font-size:12px;color:#bdc7dc;display:block;margin-bottom:6px}
+.br-round>div{display:flex;flex:1;flex-direction:column}
+.br-node{min-height:76px;display:flex;align-items:center;position:relative;flex:1}
+.br-game{border-radius:9px;background:#131720;width:100%;border:1px solid #3a4150;position:relative}
+.br-game span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#b6beca;padding:5px 9px;font-size:12px}
+.br-game span+span{border-top:1px solid var(--line)}
+.br-game .br-empty{color:#8993a5}
+.br-game .br-win{color:var(--accent);font-weight:650}
+.br-game.br-current{border-color:var(--accent)}
+.br-round:not(:last-child) .br-node:after,.br-round:not(:first-child) .br-game:before{content:"";position:absolute;width:12px;border-color:#505b70;border-style:solid}
+.br-round:not(:last-child) .br-node:after{height:50%;left:100%;top:50%;border-width:1px 1px 0 0}
+.br-round:not(:last-child) .br-node:nth-child(even):after{top:0;border-width:0 1px 1px 0}
+.br-round:not(:first-child) .br-game:before{left:-13px;top:50%;border-width:1px 0 0}
+.br-history p{padding:9px 0;font-size:13px;color:var(--muted)}
+.br-history strong{color:var(--text)}
+.br-history small{margin-right:5px;color:var(--accent)}
+@media(max-width:600px){.br-setup{padding:13px}.br-duel{gap:9px;margin-top:12px}.br-duel>b{width:30px;height:30px;top:27%;font-size:10px}.br-duel kbd{display:none}.br-run{padding:13px}.br-run small{font-size:11px}.br-duel button{padding:9px;gap:6px;border-radius:12px}.br-status{font-size:11px}.br-run .v5-note{font-size:12px}.br-title .primary,.br-winner .primary{width:100%}.br-moves{gap:4px}.br-run{scroll-margin-top:70px}}
+
+</style><style>
+.mx-entry,.mx-heading,.mx-undo{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0}
+.mx-heading{justify-content:space-between;font-size:13px;color:var(--muted)}
+.mx-entry .mx-select{border-radius:30px;padding:9px 18px;min-height:40px}
+.mx-select:before{content:"✓";font-size:12px;border:1.5px solid var(--accent);width:17px;height:17px;display:grid;place-items:center;border-radius:50%;line-height:1;color:var(--accent)}
+.mx-grid .mx-tile{position:relative;display:flex;flex-direction:column;color:var(--text);align-items:stretch;cursor:pointer;touch-action:manipulation;user-select:none;overflow:hidden;min-width:0;transition:box-shadow .12s,border-color .12s,background .12s}
+.mx-tile.v5-card{text-align:left}
+.mx-tile .v5-card-info{display:block}
+.mx-tile .mx-artist,.mx-tile small{display:block;color:var(--muted);font-size:12px;line-height:1.45;overflow-wrap:anywhere;margin:4px 0}
+.mx-tile .mx-state,.mx-tile.v5-artist-card small{display:block;font-size:12px;font-weight:680;padding:7px 1px 1px;color:#b7c2d1;margin-top:auto}
+.mx-tile .mx-state.mx-done,.mx-tile small.mx-done{color:var(--accent)}
+.mx-tile .mx-check{position:absolute;top:13px;right:13px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;line-height:1;font-size:16px;font-weight:900;background:#141821ad;color:transparent;box-shadow:0 1px 6px #0007;border:2px solid #fff;z-index:1}
+.mx-tile[aria-pressed=true]{background:#272f28;border-color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.mx-tile[aria-pressed=true] .mx-check{background:var(--accent);color:#141820;border-color:#142018}
+.mx-tile .v55-source{display:none!important}
+.mx-tile img{pointer-events:none}
+.mx-grid button:focus-visible,#mx-bar button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.mx-active .v5-content{padding-bottom:225px}
+.mx-active .v5-mobile{display:none}
+.mx-active .mx-grid button{scroll-margin-block:110px 200px}
+.mx-active #toast{bottom:190px}
+#mx-bar{position:fixed;bottom:18px;left:calc(var(--sidebar) + 18px);right:18px;max-width:940px;margin:auto;z-index:35;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;background:#202631f7;backdrop-filter:blur(20px);border:1px solid #485262;border-radius:20px;box-shadow:0 12px 36px #06090f99;padding:14px 16px}
+#mx-bar button{min-height:40px;touch-action:manipulation;margin:0}
+#mx-bar [disabled]{cursor:default}
+.mx-count{display:grid;align-content:center;margin-right:auto;gap:2px}
+.mx-count strong{font-size:16px;color:var(--accent);white-space:nowrap}
+.mx-count small{font-size:11px;color:#c7cfd9}
+.mx-tools,.mx-apply{display:flex;align-items:center;gap:7px}
+.mx-undo{position:sticky;top:86px;z-index:8;width:fit-content;margin:0 0 12px auto}
+.mx-undo .v5-btn{border-radius:30px;box-shadow:0 5px 18px #090b12aa;border-color:#465360}
+@media(max-width:1070px){
+ #mx-bar{display:grid;grid-template-columns:1fr auto;grid-template-areas:"number cancel" "tools actions";gap:6px 10px;padding:9px 14px 12px}
+ .mx-count{grid-area:number;display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+ .mx-tools{grid-area:tools;flex-wrap:wrap}
+ .mx-apply{grid-area:actions}
+ #mx-bar .mx-cancel{grid-area:cancel;justify-self:end;min-height:34px}
+}
+@media(max-width:740px){
+ #mx-bar{left:0;right:0;bottom:0;border-radius:18px 18px 0 0;padding:8px 14px max(12px,env(safe-area-inset-bottom));grid-template-areas:"number cancel" "tools tools" "actions actions";gap:6px}
+ .mx-count{gap:2px 7px}
+ .mx-tools,.mx-apply{width:100%;gap:6px;justify-content:flex-start}
+ #mx-bar .mx-tools button{padding:6px 9px;min-height:36px;font-size:12px}
+ #mx-bar .mx-apply button{flex:1;font-size:14px;min-height:44px}
+ #mx-bar .mx-cancel{font-size:14px;padding:6px 0 6px 10px}
+ .mx-active .v5-content{padding-bottom:calc(205px + env(safe-area-inset-bottom))}
+ .mx-undo{top:70px}
+ .mx-tile .mx-check{top:11px;right:11px}
+}
+@media(prefers-reduced-motion:reduce){.mx-grid .mx-tile{transition:none}}
+
 </style></head>
 <body><div id="app"></div><dialog id="modal"></dialog><div id="toast" role="status"></div><script>"use strict";
 const $=s=>document.querySelector(s), app=$("#app"), modal=$("#modal"), toast=$("#toast");
@@ -684,15 +789,15 @@ function vgrid(items,online=false,cls=""){return items.length?'<div class="v5-gr
 function vlist(items){return items.length?'<div class="v5-list">'+items.map(e=>'<div class="v5-list-row"><button class="v5-item-click" data-action="v-detail" data-value="'+attr(e.id)+'">'+vart(e,"thumb")+'<span class="text"><strong>'+esc(e.title)+'</strong><p>'+esc(e.artist)+(e.album_title?' · '+esc(e.album_title):'')+'</p></span></button><div class="actions">'+vstatus(e)+(e.kind!=="Track"?vb("v-schedule","Plan",e.id,"small ghost"):"")+vb("v-toggle",complete(e)?"Undo":"Heard",e.id,"small "+(complete(e)?"on":""))+'</div></div>').join("")+'</div>':vempty("No matching items","Adjust your filters or add music.")}
 function vNav(n,ic){return '<button data-action="v-go" data-value="'+attr(n)+'" class="'+(S.page===n?'active':'')+'"><span class="v5-nav-icon" aria-hidden="true">'+ic+'</span>'+esc(n)+'</button>'}
 function vgo(n){if(n==="Calendar")n="Planner";if(n==="Profile")n="Settings";S.page=n;V.limit=48;if(n==="Artists"){V.selectedArtist=null;V.artistLimit=60;}if(n==="Library")V.filter="";render();}
-render=function(){const user=S.me?.handle||"Listener";app.innerHTML='<div class="v5-shell"><aside class="v5-sidebar"><div class="v5-brand"><span class="v5-brand-mark">↻</span><div>Listen Later<small>PERSONAL / V6</small></div></div><nav class="v5-nav"><div class="v5-nav-label">Collection</div>'+V5NAV.slice(0,4).map(x=>vNav(...x)).join("")+'<div class="v5-nav-label">Explore</div>'+V5NAV.slice(4).map(x=>vNav(...x)).join("")+'</nav><div class="v5-side-bottom">'+vb("v-go","Review duplicates","Review","ghost")+'<div class="v5-account"><span class="circle">'+esc(user[0].toUpperCase())+'</span><div><strong>'+esc(user)+'</strong><p>Saved on this browser</p></div></div></div></aside><main class="v5-main"><header class="v5-top"><form id="v-search-form" class="v5-search"><span aria-hidden="true">⌕</span><input name="q" aria-label="Search artists, albums, or songs" placeholder="Search artists, albums, songs or Spotify links" value="'+attr(S.page==="Search"?V.searchText:"")+'" required><button type="submit">Search</button></form>'+vb("v-go","＋ Add music","Search","primary")+'</header><div id="content" class="v5-content"></div></main><nav class="v5-mobile">'+[["Home","⌂"],["Library","▤"],["Artists","◉"],["Search","⌕"],["Studio","◈"],["Planner","▦"],["Assistant","✧"],["Settings","⚙"]].map(x=>vNav(...x)).join("")+'</nav></div>';renderPage()};
+render=function(){const user=S.me?.handle||"Listener";app.innerHTML='<div class="v5-shell"><aside class="v5-sidebar"><div class="v5-brand"><span class="v5-brand-mark">↻</span><div>Listen Later<small>PERSONAL / V6.2</small></div></div><nav class="v5-nav"><div class="v5-nav-label">Collection</div>'+V5NAV.slice(0,4).map(x=>vNav(...x)).join("")+'<div class="v5-nav-label">Explore</div>'+V5NAV.slice(4).map(x=>vNav(...x)).join("")+'</nav><div class="v5-side-bottom">'+vb("v-go","Review duplicates","Review","ghost")+'<div class="v5-account"><span class="circle">'+esc(user[0].toUpperCase())+'</span><div><strong>'+esc(user)+'</strong><p>Saved on this browser</p></div></div></div></aside><main class="v5-main"><header class="v5-top"><form id="v-search-form" class="v5-search"><span aria-hidden="true">⌕</span><input name="q" aria-label="Search artists, albums, or songs" placeholder="Search artists, albums, songs or Spotify links" value="'+attr(S.page==="Search"?V.searchText:"")+'" required><button type="submit">Search</button></form>'+vb("v-go","＋ Add music","Search","primary")+'</header><div id="content" class="v5-content"></div></main><nav class="v5-mobile">'+[["Home","⌂"],["Library","▤"],["Artists","◉"],["Search","⌕"],["Studio","◈"],["Planner","▦"],["Assistant","✧"],["Settings","⚙"]].map(x=>vNav(...x)).join("")+'</nav></div>';renderPage()};
 renderPage=function(){let el=$("#content");if(!el)return;const p=({Home:vhome,Studio:sStudio,Library:vlibrary,Artists:vartistsPage,Search:vsearchPage,Discover:vdiscover,Planner:vplanner,Assistant:vassistant,Stats:()=>stats(),Settings:vsettings,Review:vreviewPage,Projects:()=>projectPage(),Calendar:vplanner,Profile:vsettings})[S.page]||vhome;el.innerHTML=p()};
 function vhome(){const rel=typeof v54SavedViews==="function"?v54SavedViews(releases(S.entries)):releases(S.entries),done=rel.filter(complete),songs=(typeof v54SavedViews==="function"?v54SavedViews(tracks(S.entries)):tracks(S.entries)).filter(complete),queue=rel.filter(pending).sort((a,b)=>queueScore(b)-queueScore(a)),today=rel.filter(e=>e.scheduled===localDate()&&!complete(e)),artworks=[...today,...queue,...done].filter(e=>e.image).filter((e,i,a)=>a.findIndex(x=>x.image===e.image)===i).slice(0,3),dups=vDuplicateGroups(readDatabase()).length;return '<div class="v5-hero"><div><div class="v5-kicker">'+esc(new Date().toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"}))+'</div><h1>What’s next,<br>'+esc(S.me.handle)+'?</h1><p>Pick up your listening plan, explore an artist, or find a new album to add to your collection.</p><div class="v5-hero-actions">'+vb("v-go","Plan my listening","Planner","primary")+sbtn("tab","Shuffle queue","Shuffle")+sbtn("tab","Release radar","Radar")+vb("v-go","Ask the assistant","Assistant")+'</div></div><div class="v5-hero-cover">'+(artworks.length?artworks.map(x=>vart(x)).join(""):[{title:"Discover"},{title:"Listen"},{title:"Repeat"}].map(x=>vart(x)).join(""))+'</div></div><div class="v5-stat-grid">'+vstat("Releases heard",vfmt(done.length),true)+vstat("Songs heard",vfmt(songs.length))+vstat("In your queue",vfmt(queue.length))+vstat("Artists",vfmt(artists().length))+'</div>'+(dups?'<div class="v5-banner"><p><strong>'+dups+' possible duplicate group'+(dups===1?'':'s')+'</strong> found. Nothing has been merged or removed.</p>'+vb("v-go","Review duplicates","Review","small")+'</div>':'')+'<div class="v5-double">'+vsec("Today’s plan",today.length?vlist(today.slice(0,6)):vempty("Nothing planned for today","Create a daily or weekly listening plan.",vb("v-plan-draft","Build today's plan","1","primary")),vb("v-go","See planner","Planner","ghost small"))+vsec("Quick discovery",'<div class="v5-panel"><h3>Find something new</h3><p class="v5-note">Search an artist or use the assistant to find your next album.</p><form id="v-search-mini" class="row spaced"><input name="q" placeholder="Artist or album" required><button class="v5-btn primary" type="submit">Find</button></form>'+vb("v-go","Explore discovery tree","Discover","small ghost")+'</div>')+'</div>'+vsec("Up next",vgrid(queue.slice(0,6)),vb("v-tab-nav","View queue","Queue","ghost small"))+vsec("Recently heard",vgrid(done.slice().sort((a,b)=>(b.listened||b.added).localeCompare(a.listened||a.added)).slice(0,6)),vb("v-tab-nav","My releases","Heard","ghost small"))}
 function vlibrary(){let a=S.entries.filter(e=>V.tab==="Songs"?e.kind==="Track":V.tab==="Queue"?e.kind!=="Track"&&pending(e):V.tab==="Heard"?e.kind!=="Track"&&complete(e):e.kind!=="Track");const q=vnorm(V.filter);a=a.filter(e=>(!q||vnorm([e.title,e.artist,e.album_title,e.genre].join(" ")).includes(q))&&(V.libKind==="All"||e.kind===V.libKind)&&(V.libGenre==="All"||e.genre===V.libGenre));a.sort((x,y)=>V.libSort==="Title"?x.title.localeCompare(y.title):V.libSort==="Artist"?x.artist.localeCompare(y.artist)||x.title.localeCompare(y.title):V.libSort==="Rating"?y.rating-x.rating:V.libSort==="Release date"?(y.release||"").localeCompare(x.release||""):(y.added||"").localeCompare(x.added||""));const vis=a.slice(0,V.limit);return vhead("Your library","Releases and individual songs are organized separately.",vb("v-import","Import backup")+vb("export","Export","", "ghost"))+'<div class="v5-pills">'+["Releases","Songs","Queue","Heard"].map(t=>vp("v-tab",t,t,V.tab===t)).join("")+'</div><div class="v5-filters"><input id="v-library-filter" aria-label="Filter your library" placeholder="Filter your library" value="'+attr(V.filter)+'"><select data-vfilter="libKind" aria-label="Release type">'+options(["All",...(V.tab==="Songs"?[]:kinds.filter(k=>k!=="Track"))],V.libKind)+'</select><select data-vfilter="libGenre" aria-label="Genre">'+options(["All",...new Set([...genres,...S.entries.map(e=>e.genre).filter(Boolean)])],V.libGenre)+'</select><select data-vfilter="libSort" aria-label="Sort">'+options(["Recently added","Title","Artist","Rating","Release date"],V.libSort)+'</select>'+vb("v-view",V.libView==="grid"?"☷ List view":"▦ Grid view","","small")+'</div><p class="v5-note">'+vfmt(a.length)+' '+(V.tab==="Songs"?"songs":"releases")+'</p><div class="spaced">'+(V.tab==="Songs"||V.libView==="list"?vlist(vis):vgrid(vis))+'</div>'+(vis.length<a.length?vb("v-more","Show more ("+vis.length+" of "+a.length+")","",""):"")}
 function vArtistArt(n,a=null){return {title:n,image:a?safeUrl(a.image):safeUrl(trackRecord(n)?.image)}}
 function vartistCard(n,a=null){let items=artistItems(n),rel=typeof v54SavedViews==="function"?v54SavedViews(releases(items)):releases(items),count=(typeof v54SavedViews==="function"?v54SavedViews(tracks(items)):tracks(items)).filter(complete).length,ref=a?vref(a):n;return '<button class="v5-artist-card" data-action="'+(a?"v-open-artist-online":"v-open-artist")+'" data-value="'+attr(ref)+'">'+vart(vArtistArt(n,a),"round")+'<strong title="'+attr(n)+'">'+esc(n)+'</strong><p>'+(a?esc(a.genre||a.description||"Artist")+(typeof v55ArtistCaption==="function"?v55ArtistCaption(a):""):rel.filter(complete).length+' releases heard · '+count+' songs')+'</p></button>'}
-function vartistsPage(){if(V.selectedArtist)return vartistProfile();let rows=artists().filter(([n])=>!V.artistFilter||vnorm(n).includes(vnorm(V.artistFilter)));return vhead("Artists","Browse artist profiles, saved music and discographies.",vb("v-go","＋ Find an artist","Search","primary"))+'<div class="v5-filters"><input id="v-artist-filter" placeholder="Filter your artists" value="'+attr(V.artistFilter)+'" aria-label="Filter artists"><p class="v5-note">'+vfmt(rows.length)+' artists</p></div><div class="v5-artist-grid">'+rows.slice(0,V.artistLimit).map(([n])=>vartistCard(n)).join("")+'</div>'+(rows.length?rows.length>V.artistLimit?'<div class="spaced">'+vb("v-artist-more","Show more artists")+'</div>':"":vempty("No artists yet","Search any artist to browse their releases.",vb("v-go","Find an artist","Search","primary")))}
+function vartistsPage(){if(V.selectedArtist)return vartistProfile();let rows=artists().filter(([n])=>!V.artistFilter||vnorm(n).includes(vnorm(V.artistFilter)));return vhead("Artists","Browse artist profiles, saved music and discographies.",vb("v-go","＋ Find an artist","Search","primary"))+'<div class="v5-filters"><input id="v-artist-filter" placeholder="Filter your artists" value="'+attr(V.artistFilter)+'" aria-label="Filter artists"><p class="v5-note">'+vfmt(rows.length)+' artists</p></div>'+mxArtists('artists',rows.map(([name])=>({name})),()=>'<div class="v5-artist-grid">'+rows.slice(0,V.artistLimit).map(([n])=>vartistCard(n)).join("")+'</div>')+(rows.length?(!mx&&rows.length>V.artistLimit)?'<div class="spaced">'+vb("v-artist-more","Show more artists")+'</div>':"":vempty("No artists yet","Search any artist to browse their releases.",vb("v-go","Find an artist","Search","primary")))}
 function vartistProfile(){const a=V.selectedArtist,n=a.name,items=artistItems(n),rel=releases(items),song=tracks(items),done=rel.filter(complete).length,tracked=!!trackRecord(n),catalog=V.catalog.filter(x=>V.catalogMode==="appearances"?true:x.kind!=="Track"),loc=V.artistTab==="Songs"?song:V.artistTab==="Saved"?rel:V.artistTab==="Discography"?rel.filter(e=>!catalog.some(x=>vsaved(x)?.id===e.id)):[];return '<div class="v5-section-head">'+vb("v-back-artists","‹ All artists","","ghost small")+'</div><div class="v5-artist-hero">'+vart(vArtistArt(n,a),"round")+'<div><div class="v5-kicker">Artist</div><h1>'+esc(n)+'</h1><p>'+done+' / '+rel.length+' saved releases heard · '+song.filter(complete).length+' songs heard</p><div class="v5-actions">'+vb("v-follow",tracked?"✓ Following":"＋ Follow artist",n,tracked?"on":"primary")+vb("tree-root-from","Discover related",n)+vb("artist-project","Create project",n)+'</div></div></div><div class="v5-pills">'+["Discography","Editions","Saved","Songs","Features"].map(x=>vp("v-artist-tab",x,x,V.artistTab===x)).join("")+'</div>'+(V.artistTab==="Saved"?vgrid(rel):V.artistTab==="Songs"?vlist(song.slice(0,150))+(song.length>150?'<p class="v5-note">Showing first 150 songs. Search them in Library.</p>':''):'<div class="v5-panel"><div class="v5-section-head"><div><h2>'+(V.artistTab==="Features"?"Credited appearances":V.artistTab==="Editions"?"Catalog editions":"Available discography")+'</h2><p class="v5-note">Catalog coverage varies. Spotify shows albums with credits in Features; other sources may show individual recordings. Editions stay separate.</p></div>'+vb("v-load-artist",V.catalogStatus==="loading"?"Loading…":V.catalogStatus==="loaded"?"Refresh":"Load catalog","","small "+(V.catalogStatus==="idle"?"primary":""))+'</div>'+(V.catalogStatus==="loading"?'<div class="v5-loading">Fetching catalog…</div>':V.catalogStatus==="error"?'<div class="v5-note">'+esc(V.catalogError)+' '+vb("v-load-artist","Retry","","small")+'</div>':"")+(V.catalogStatus==="choose"?'<div class="v5-artist-grid">'+V.artistMatches.map(x=>'<button class="v5-artist-card" data-action="v-select-artist" data-value="'+attr(vref(x))+'">'+vart(vArtistArt(x.name,x),"round")+'<strong>'+esc(x.name)+'</strong><p>'+esc(x.description||x.genre||"Artist")+'</p></button>').join("")+'</div>':"")+(catalog.length?'<div class="v5-actions spaced"><p class="v5-note">'+catalog.length+' results · '+esc(V.catalogProvider||"Catalog")+'</p>'+vb("v-save-catalog","＋ Save displayed releases","","small")+(V.catalogNext!=null?vb("v-more-catalog","Load more","","small"):"")+'</div>'+vgrid(catalog,true,"compact"):(V.catalogStatus==="loaded"?vempty("No results for this catalog","Try another source or add a release manually.",vb("add-manual","Manual add")):""))+'<div class="v5-actions spaced">'+vb("v-artist-source","Apple Music","apple","small ghost")+vb("v-artist-source","MusicBrainz","mb","small ghost")+vb("v-artist-source","Spotify","spotify","small ghost")+vb("add-manual","Add manually","","small ghost")+'</div></div>'+(loc.length?vsec("Already in your library",vgrid(loc)):""))}
-function vsearchPage(){const term=V.searchText,q=vnorm(term),localA=q?artists().filter(([n])=>vnorm(n).includes(q)).slice(0,12):[],localR=q?S.entries.filter(e=>e.kind!=="Track"&&vnorm(e.title+" "+e.artist).includes(q)).slice(0,18):[],localT=q?tracks(S.entries).filter(e=>vnorm(e.title+" "+e.artist).includes(q)).slice(0,30):[];return vhead("Search & add",term?'Results for “'+term+'”':"Find music by name or paste a Spotify link.",vb("add-manual","Manual add","","ghost"))+'<div class="v5-pills">'+["All","Artists","Albums","Songs"].map(t=>vp("v-search-tab",t,t,V.searchTab===t)).join("")+'</div>'+(V.searchBusy?'<div class="v5-loading">Searching the music catalog…</div>':"")+(V.searchError?'<div class="v5-banner"><p>'+esc(V.searchError)+'</p>'+vb("v-search-again","Retry","","small")+'</div>':"")+(term?((["All","Artists"].includes(V.searchTab)&&(localA.length||V.onlineArtists.length))?vsec("Artists",'<div class="v5-artist-grid">'+(typeof v55SearchArtistCards==="function"?v55SearchArtistCards(localA,V.onlineArtists):localA.map(([n])=>vartistCard(n)).join("")+V.onlineArtists.filter(a=>!localA.some(([n])=>artistKey(n)===artistKey(a.name))).map(a=>vartistCard(a.name,a)).join(""))+'</div>'):"")+((["All","Albums"].includes(V.searchTab)&&(localR.length||V.onlineReleases.length))?vsec("Releases",vgrid([...localR,...V.onlineReleases],true)):"")+((["All","Songs"].includes(V.searchTab)&&(localT.length||V.onlineTracks.length))?vsec("Songs",vgrid([...localT,...V.onlineTracks],true)):"")+((V.searchTab==="Songs"&&!V.onlineTracks.length&&!V.searchBusy)?vb("v-search-songs","Find songs in public catalog","","primary"):"")+(!V.searchBusy&&!localA.length&&!localR.length&&!localT.length&&!V.onlineArtists.length&&!V.onlineReleases.length&&!V.onlineTracks.length?vempty("No results yet","Try another artist, album title, or paste a Spotify link.",vb("add-manual","Add manually")):""):vempty("Find your next listen","Use the top search bar. Try Lil Uzi Vert, Steve Lacy, or an album name.") )}
+function vsearchPage(){const term=V.searchText,q=vnorm(term),localA=q?artists().filter(([n])=>vnorm(n).includes(q)).slice(0,12):[],localR=q?S.entries.filter(e=>e.kind!=="Track"&&vnorm(e.title+" "+e.artist).includes(q)).slice(0,18):[],localT=q?tracks(S.entries).filter(e=>vnorm(e.title+" "+e.artist).includes(q)).slice(0,30):[];return vhead("Search & add",term?'Results for “'+term+'”':"Find music by name or paste a Spotify link.",vb("add-manual","Manual add","","ghost"))+'<div class="v5-pills">'+["All","Artists","Albums","Songs"].map(t=>vp("v-search-tab",t,t,V.searchTab===t)).join("")+'</div>'+(V.searchBusy?'<div class="v5-loading">Searching the music catalog…</div>':"")+(V.searchError?'<div class="v5-banner"><p>'+esc(V.searchError)+'</p>'+vb("v-search-again","Retry","","small")+'</div>':"")+(term?((["All","Artists"].includes(V.searchTab)&&(localA.length||V.onlineArtists.length))?vsec("Artists",mxSearchArtists(localA,V.onlineArtists)):"")+((["All","Albums"].includes(V.searchTab)&&(localR.length||V.onlineReleases.length))?vsec("Releases",mxSearchMusic("findReleases",[...localR,...V.onlineReleases])):"")+((["All","Songs"].includes(V.searchTab)&&(localT.length||V.onlineTracks.length))?vsec("Songs",mxSearchMusic("findSongs",[...localT,...V.onlineTracks])):"")+((V.searchTab==="Songs"&&!V.onlineTracks.length&&!V.searchBusy)?vb("v-search-songs","Find songs in public catalog","","primary"):"")+(!V.searchBusy&&!localA.length&&!localR.length&&!localT.length&&!V.onlineArtists.length&&!V.onlineReleases.length&&!V.onlineTracks.length?vempty("No results yet","Try another artist, album title, or paste a Spotify link.",vb("add-manual","Add manually")):""):vempty("Find your next listen","Use the top search bar. Try Lil Uzi Vert, Steve Lacy, or an album name.") )}
 function vdiscover(){return vhead("Discover","Explore related artists and new listening directions.",vb("v-go","Ask the AI assistant","Assistant","primary"))+discoveryTreeSection()+vsec("From your library",vgrid(releases(nextQueue()).slice(0,8)))}
 function vSettingsConfig(){try{const d=JSON.parse(localStorage.getItem("listen-later-v5-connection")||"{}");return {url:safeUrl(d.url).replace(/\/$/,""),token:sessionStorage.getItem("listen-later-v5-token")||""}}catch{return {url:"",token:""}}}
 function vConnected(){let c=vSettingsConfig();return !!(c.url&&c.token)}
@@ -1074,12 +1179,12 @@ function v52ArtistProfile(){
  let groups=v52AllArtistGroups(),filtered=groups.filter(g=>(V52.kind==="All"||g.representative.kind===V52.kind)&&(V52.only==="All"||V52.only==="Saved"&&g.saved.length||V52.only==="Not saved"&&g.editions.some(c=>!c.saved.length)||V52.only==="Heard"&&g.editions.some(c=>c.heard)||V52.only==="Unheard"&&g.editions.some(c=>c.saved.length&&!c.heard)));
  const readPrefs=readDatabase().studio.prefs,goals=v54SavedViews(items.filter(e=>sCounts(e,readPrefs))),hero='<div class="v5-section-head">'+vb("v-back-artists","‹ All artists","","ghost small")+sbtn("rank","Rank albums",n,"small")+'</div><div class="v5-artist-hero">'+v55PortraitHero(n,a)+'<div><div class="v5-kicker">Artist</div><h1>'+esc(n)+'</h1><p>'+heard+' / '+owned.length+' distinct saved releases heard · '+songs+' songs heard</p>'+sMeter(goals)+'<div class="v5-actions">'+sbtn('tab','Goal settings','Progress','small ghost')+vb("v52-import-all",V52.importing?"Importing…":"＋ Add discography","","primary")+(V52.importing?vb("v52-cancel-import","Cancel","","small ghost"):"")+vb("v-follow",tracked?"✓ Following":"Follow artist",n,tracked?"on":"")+vb("tree-root-from","Discover related",n,"ghost")+'</div><p class="v5-note">'+esc(V52.importNote||"Add available albums, EPs, singles and credited appearances in one click. Already saved titles won't be added again.")+'</p></div></div>';
  const tabs='<div class="v5-pills">'+["Discography","Saved","Songs","Features","Editions"].map(t=>vp("v-artist-tab",t,t,t===V.artistTab)).join("")+'</div>';
- if(V.artistTab==="Songs")return hero+tabs+batchControls(v52Groups(tracks(items)))+v54SongList(v52Groups(tracks(items)).slice(0,150));
+ if(V.artistTab==="Songs"){const songs=v52Groups(tracks(items));return hero+tabs+mxMusic('artistSongs',songs,()=>v54SongList(songs.slice(0,150)))}
  let status=V.catalogStatus==="loading"?'<div class="v5-loading">Loading catalog…</div>':V.catalogStatus==="error"?'<div class="v5-banner"><p>'+esc(V.catalogError)+'</p>'+vb("v-load-artist","Retry","","small")+'</div>':V.catalogStatus==="choose"?v55ArtistPicker(V.artistMatches,n):"";
  if(V.catalogStatus==="choose")return hero+status;
  const filters='<div class="v5-filters"><select id="v52-kind" aria-label="Filter release type">'+options(["All","Album","EP","Single","Mixtape","Compilation","Feature","Live","Remix","Other"],V52.kind)+'</select><select id="v52-status" aria-label="Filter saved status">'+options(["All","Saved","Not saved","Heard","Unheard"],V52.only)+'</select><p class="v5-note">'+filtered.length+' distinct titles · '+groups.reduce((sum,g)=>sum+g.editions.length,0)+' edition groups</p></div>'+(V.catalogStatus==='loaded'?'<p class="v5-note">Artwork is checked as releases come into view.</p>':'');
  const controls=V.artistTab==="Saved"?"":'<div class="v5-actions spaced">'+vb("v-load-artist","Refresh catalog","","small ghost")+vb("v-artist-source","Apple Music","apple","small ghost")+vb("v-artist-source","MusicBrainz","mb","small ghost")+(V.catalogNext!=null?vb("v52-load-all","Load remaining pages","","small primary"):"")+'</div><p class="v5-note">'+esc(V.catalogProvider||"Public catalogs")+' · '+esc(V52.artState||"Live cover artwork links to its music source; saved artwork is reused when available")+'. A provider can omit releases or feature credits.</p>';
- return hero+tabs+status+filters+batchControls(filtered,c=>V52.only==="All"||V52.only==="Saved"&&c.saved.length||V52.only==="Not saved"&&!c.saved.length||V52.only==="Heard"&&c.heard||V52.only==="Unheard"&&c.saved.length&&!c.heard,V52.kind)+v52Grid(filtered,"compact")+controls;
+ return hero+tabs+status+filters+mxMusic('discography',filtered,()=>v52Grid(filtered,"compact"),c=>V52.only==="All"||V52.only==="Saved"&&c.saved.length||V52.only==="Not saved"&&!c.saved.length||V52.only==="Heard"&&c.heard||V52.only==="Unheard"&&c.saved.length&&!c.heard,V52.kind)+controls;
 }
 vartistProfile=v52ArtistProfile;
 // Possible overlaps are reviewed explicitly; do not merge on a fuzzy title or across conflicting editions.
@@ -1096,7 +1201,7 @@ vlibrary=function(){
  const q=vnorm(V.filter);rows=rows.filter(e=>(!q||vnorm([e.title,e.artist,e.album_title,e.genre].join(" ")).includes(q))&&(V.libKind==="All"||e.kind===V.libKind)&&(V.libGenre==="All"||e.genre===V.libGenre));
  rows.sort((x,y)=>V.libSort==="Title"?x.title.localeCompare(y.title):V.libSort==="Artist"?x.artist.localeCompare(y.artist)||x.title.localeCompare(y.title):V.libSort==="Rating"?y.rating-x.rating:V.libSort==="Release date"?(y.release||"").localeCompare(x.release||""):(y.added||"").localeCompare(x.added||""));
  const groups=v52Groups(rows,true).filter(g=>V.tab==="Queue"?g.editions.some(c=>c.saved.some(pending)&&!c.heard):V.tab==="Heard"?g.editions.some(c=>c.heard):true),vis=groups.slice(0,V.limit),matching=new Set(rows.map(e=>e.id));
- return vhead("Your library","One card per release title. Open Versions or Sources for editions and original records.",vb("v-import","Import backup")+vb("export","Export","","ghost")+vb("v-go","Review duplicates","Review","ghost"))+'<div class="v5-pills">'+["Releases","Songs","Queue","Heard"].map(t=>vp("v-tab",t,t,V.tab===t)).join("")+'</div><div class="v5-filters"><input id="v-library-filter" aria-label="Filter your library" placeholder="Filter your library" value="'+attr(V.filter)+'"><select data-vfilter="libKind" aria-label="Release type">'+options(["All",...(V.tab==="Songs"?[]:kinds.filter(k=>k!=="Track"))],V.libKind)+'</select><select data-vfilter="libGenre" aria-label="Genre">'+options(["All",...new Set([...genres,...S.entries.map(e=>e.genre).filter(Boolean)])],V.libGenre)+'</select><select data-vfilter="libSort" aria-label="Sort">'+options(["Recently added","Title","Artist","Rating","Release date"],V.libSort)+'</select></div><p class="v5-note">'+vfmt(groups.length)+(V.tab==='Songs'?' distinct songs · ':' distinct releases · ')+vfmt(groups.reduce((n,g)=>n+g.editions.length,0))+' edition groups</p><div class="spaced">'+batchControls(groups,c=>c.saved.some(x=>matching.has(x.id))&&(V.tab==="Queue"?c.saved.some(pending)&&!c.heard:V.tab==="Heard"?c.heard:true),V.libKind)+(V.tab==="Songs"?v54SongList(vis):v52Grid(vis))+'</div>'+(vis.length<groups.length?vb("v-more","Show more ("+vis.length+" of "+groups.length+")","",""):"")
+ return vhead("Your library","One card per release title. Open Versions or Sources for editions and original records.",vb("v-import","Import backup")+vb("export","Export","","ghost")+vb("v-go","Review duplicates","Review","ghost"))+'<div class="v5-pills">'+["Releases","Songs","Queue","Heard"].map(t=>vp("v-tab",t,t,V.tab===t)).join("")+'</div><div class="v5-filters"><input id="v-library-filter" aria-label="Filter your library" placeholder="Filter your library" value="'+attr(V.filter)+'"><select data-vfilter="libKind" aria-label="Release type">'+options(["All",...(V.tab==="Songs"?[]:kinds.filter(k=>k!=="Track"))],V.libKind)+'</select><select data-vfilter="libGenre" aria-label="Genre">'+options(["All",...new Set([...genres,...S.entries.map(e=>e.genre).filter(Boolean)])],V.libGenre)+'</select><select data-vfilter="libSort" aria-label="Sort">'+options(["Recently added","Title","Artist","Rating","Release date"],V.libSort)+'</select></div><p class="v5-note">'+vfmt(groups.length)+(V.tab==='Songs'?' distinct songs · ':' distinct releases · ')+vfmt(groups.reduce((n,g)=>n+g.editions.length,0))+' edition groups</p><div class="spaced">'+mxMusic('library',groups,()=>V.tab==="Songs"?v54SongList(vis):v52Grid(vis),c=>c.saved.some(x=>matching.has(x.id))&&(V.tab==="Queue"?c.saved.some(pending)&&!c.heard:V.tab==="Heard"?c.heard:true),V.libKind)+'</div>'+(!mx&&vis.length<groups.length?vb("v-more","Show more ("+vis.length+" of "+groups.length+")","",""):"")
 };
 // Group display by exact title / artist, but never automatically merge records across different editions.
 const v52BeforeSave=vSaveOnline;
@@ -1310,68 +1415,230 @@ function v55Observe(){if(typeof IntersectionObserver==='undefined')return;if(V55
 const v55PreviousRender=renderPage;renderPage=function(){const result=v55PreviousRender();v55Observe();if(typeof IntersectionObserver!=="undefined")v55LoadPortrait();return result};
 // Failed URLs instantly reveal initials or the next verified source, then repair in background.
 document.addEventListener('error',event=>{const img=event.target;if(img?.tagName!=='IMG')return;const art=img.closest?.('.v5-art');if(!art)return;const src=img.getAttribute('src');if(!src)return;V55.failed.add(src);const card=art.closest?.('[data-v55-group]');if(card){const g=V52.groups.get(card.getAttribute('data-v55-group'));if(g){v55PaintCard(card,g);v55Queue(g);return}}img.style.display='none'},true);
-let batchRows=[],batchUndo=null;
-function batchControls(groups,allow=()=>true,kind='All'){
- batchRows=groups.flatMap(g=>g.editions).filter(c=>allow(c)&&(kind==='All'||c.representative.kind===kind));
- return '<div class="v5-actions spaced">'+(batchRows.length?'<button class="v5-btn" id="batchOpen">Select multiple</button>':'')+(batchUndo?'<button class="v5-btn ghost" id="batchUndo">Undo last batch ('+batchUndo.count+')</button>':'')+'</div>';
+
+// V6.2. Selection lives only on the current page. Album IDs and catalog identities
+// survive paging, filtering and asynchronous artwork or catalog updates.
+let mx=null,batchUndo=null;
+const mxAreas=new Map();
+function mxContext(){
+ return JSON.stringify([S.page,S.page==='Library'?V.tab:S.page==='Artists'?[V.selectedArtist?.name||'',V.selectedArtist?V.artistTab:'']:S.page==='Search'?V.searchTab:S.page==='Studio'?six.tab:'']);
 }
-function batchPicker(){
- const rows=batchRows.slice(),start=localStorage.getItem(STORAGE_KEY);
- const btn=(id,name)=>'<button type="button" class="v5-btn small" id="'+id+'">'+name+'</button>';
- openModal('<div class="v5-section-head"><h2>Select music</h2>'+vb('close','Cancel','','ghost')+'</div>'+
- '<div class="v5-actions">'+btn('pickAll','Select all')+(rows.some(c=>c.representative.kind==='Album')?btn('pickAlbums','Select albums'):'')+btn('pickNone','Clear')+'</div>'+
- '<p class="v5-note">Includes all loaded matches. Each edition has its own checkbox.</p>'+
- '<div class="batchList">'+rows.map((c,i)=>{
+function mxButton(action,label,cls='',disabled=false){
+ return `<button type="button" class="v5-btn ${cls}" data-mx="${action}"${disabled?' disabled':''}>${esc(label)}</button>`
+}
+function mxControls(id,artists,rows){
+ mxAreas.set(id,{artists,rows});
+ if(mx)return '';
+ return rows.length?`<div class="mx-entry">${mxButton('start-'+id,'Select','mx-select')}</div>`:''
+}
+function mxEditionKey(c){
+ if(c.saved.length)return 'saved:'+c.saved.map(e=>e.id).sort()[0];
  const e=c.representative;
- return '<label><input type="checkbox" value="'+i+'"><span><strong>'+esc(e.title)+'</strong><small>'+esc([e.artist,e.kind,e.release?.slice(0,4),v54EditionName(c)].filter(Boolean).join(' · '))+'</small></span><small>'+esc(c.heard?'✓ Heard':c.saved.length?e.status:'New')+'</small></label>'
- }).join('')+'</div><p id="batchCount" aria-live="polite"></p><div class="v5-actions"><button class="v5-btn primary" id="batchHeard">Mark heard</button>'+btn('batchQueue','Set to listen')+'</div><p class="v5-note">New items will be saved. Mark heard leaves unknown listening dates blank. Set to listen resets progress and listening dates.</p>');
- const get=id=>modal.querySelector('#'+id),boxes=[...modal.querySelectorAll('.batchList input')],chosen=()=>boxes.filter(b=>b.checked).map(b=>rows[b.value]);
- function count(){
-  const sel=chosen();get('batchCount').textContent=sel.length+' selected · '+sel.filter(c=>!c.saved.length).length+' new';
-  get('batchHeard').disabled=get('batchQueue').disabled=!sel.length;
- }
- for(const id of ['pickAll','pickAlbums','pickNone'])if(get(id))get(id).onclick=()=>{
-  boxes.forEach((b,i)=>b.checked=id==='pickAll'||id==='pickAlbums'&&rows[i].representative.kind==='Album');count();
- };
- modal.querySelector('.batchList').onchange=count;count();
- async function apply(heard){
-  try{
-   if(start!==localStorage.getItem(STORAGE_KEY)){closeModal();await vRefresh();notify('Library changed. Please select again.');return}
-   const db=readDatabase(),byId=new Map(db.entries.map(e=>[e.id,e])),sel=chosen();
-   if(!sel.length)return;
-   for(const c of sel){
-    const targets=c.saved.map(e=>byId.get(e.id));
-    if(!targets.length){
-     const row=cleanRelease(suggestGenre({...vFindArt(c.representative),id:unique(),status:'To Listen',priority:'Normal priority'}));
-     db.entries.push(row);targets.push(row);
-    }
-    for(const e of targets){
-     if(heard){if(!complete(e)){e.status='Listened';e.progress=100;e.history_unknown=!e.listened}}
-     else {updateStatus(e,'To Listen');e.history_unknown=false}
-    }
-   }
-   commit(db);batchUndo={start,end:localStorage.getItem(STORAGE_KEY),count:sel.length};
-   closeModal();await vRefresh();notify(sel.length+(heard?' marked heard':' set to listen'));
-  }catch(err){if(modal.open)get('batchCount').textContent=err.message;else notify(err.message)}
- }
- get('batchHeard').onclick=()=>apply(true);get('batchQueue').onclick=()=>apply(false);
+ return 'new:'+(v54IdentityKeys(e).sort()[0]||JSON.stringify([v52FamilyKey(e),v54Signature(e)]))
 }
-document.addEventListener('click',async event=>{
- try{
-  if(event.target.id==='batchOpen')batchPicker();
-  if(event.target.id==='batchUndo'&&batchUndo){
-   const {start,end}=batchUndo;
-   if(localStorage.getItem(STORAGE_KEY)!==end){batchUndo=null;await vRefresh();notify('Library changed. Undo skipped to protect newer edits.');return}
-   sAuto(end);if(start===null)localStorage.removeItem(STORAGE_KEY);else localStorage.setItem(STORAGE_KEY,start);
-   batchUndo=null;await vRefresh();notify('Batch undone.');
+function mxMusic(id,groups,regular,allow=()=>true,kind='All'){
+ const list=[];
+ for(const g of groups)for(const c of g.editions){
+  if(allow(c)&&(kind==='All'||c.representative.kind===kind))list.push({key:mxEditionKey(c),c,g});
+ }
+ const controls=mxControls(id,false,list);
+ if(mx?.id!==id)return controls+regular();
+ return mxGrid(list,false)
+}
+function mxArtists(id,records,regular,ambiguous=0){
+ const list=records.map(({name,a})=>{
+  const tracked=trackRecord(name);
+  const remembered=v55ChoiceMap()[artistKey(name)];
+  const ref=a||(v55RefValid(remembered)&&artistKey(remembered.name)===artistKey(name)?remembered:null);
+  return {key:artistKey(tracked?.name||name),name,a:ref,tracked};
+ });
+ const rows=[...new Map(list.map(r=>[r.key,r])).values()];
+ const controls=mxControls(id,true,rows);
+ if(mx?.id!==id)return controls+regular();
+ return (ambiguous?'<p class="v5-note">Profiles that share a name are hidden here. Open their profiles individually to choose the right artist.</p>':'')+mxGrid(rows,true)
+}
+function mxSearchArtists(local,online){
+ const normal=v55SearchArtistCards(local,online);
+ const records=local.map(([name])=>({name})),seen=new Set(records.map(x=>artistKey(x.name)));
+ for(const a of online){
+  const key=artistKey(a.name);
+  if(seen.has(key)||V55.searchChoices.has(key))continue;
+  seen.add(key);records.push({name:a.name,a});
+ }
+ return mxArtists('findArtists',records,()=>'<div class="v5-artist-grid">'+normal+'</div>',V55.searchChoices.size)
+}
+function mxSearchMusic(id,items){
+ const groups=v52Groups(items,true);return mxMusic(id,groups,()=>v52Grid(groups))
+}
+function mxCard(row,index){
+ const pressed=mx.chosen.has(row.key);
+ const toggle=`data-mx="item" data-idx="${index}" aria-pressed="${pressed}"`;
+ const check='<span class="mx-check" aria-hidden="true">✓</span>';
+ if(!row.c){
+  const details=row.a?.genre||row.a?.description||'';
+  return `<button type="button" class="v5-artist-card mx-tile" ${toggle}>${vart(vArtistArt(row.name,row.a),'round')}${check}<strong>${esc(row.name)}</strong>${details?'<p>'+esc(details)+'</p>':''}<small class="${row.tracked?'mx-done':''}">${row.tracked?'Following':'Not followed'}</small></button>`
+ }
+ const {g,c}=row,e=c.representative;
+ const view={...g,representative:e,promos:c.rows.filter(v53Promo)};
+ if(!view.promos.length&&g.editions.length===1)view.promos=g.promos;
+ const art=v55CardVisual(view).art,ref=v52GroupRef(view);
+ const meta=[e.kind,e.release?.slice(0,4),g.editions.length>1?v54EditionName(c):e.edition].filter(Boolean).join(' · ');
+ const status=c.heard?'Heard':c.saved.length?e.status:'New';
+ return `<button type="button" class="v5-card mx-tile" data-v55-group="${attr(ref)}" ${toggle}><span class="v5-open">${art}${check}<span class="v5-card-info"><strong title="${attr(e.title)}">${esc(e.title)}</strong><span class="mx-artist">${esc(e.artist)}</span><small>${esc(meta)}</small></span></span><span class="v55-source" hidden></span><span class="mx-state ${c.heard?'mx-done':''}">${esc(status)}</span></button>`
+}
+function mxGrid(rows,artists){
+ const total=rows.length,shown=Math.min(mx.limit,total);
+ return `<div class="mx-heading"><span>${artists?'Tap artists to select them.':'Tap covers to select. Each edition is separate.'}</span><span>${total} ${artists?'artists':'items'}</span></div>`+
+  (total?`<div class="${artists?'v5-artist-grid':'v5-grid compact'} mx-grid">${rows.slice(0,shown).map(mxCard).join('')}</div>`:'<p class="v5-note">No matches. Try another filter.</p>')+
+  (shown<total?'<div class="mx-entry">'+mxButton('more','Show more ('+shown+' of '+total+')')+'</div>':'')
+}
+function mxBar(){
+ const area=mxAreas.get(mx.id),rows=area?.rows||[],sel=[...mx.chosen.values()],n=sel.length;
+ const visible=rows.filter(r=>mx.chosen.has(r.key)).length,extra=n-visible;
+ const fresh=sel.filter(r=>r.c&&!r.c.saved.length).length;
+ const stats=[extra>0?extra+' outside filter':'',fresh?fresh+' new':''].filter(Boolean).join(' · ');
+ const hasAlbums=rows.some(r=>r.c?.representative.kind==='Album');
+ const all=rows.length>0&&visible===rows.length;
+ const actions=mx.artists?
+  mxButton('follow','Follow','primary',!sel.some(x=>!x.tracked))+mxButton('unfollow','Unfollow','',!sel.some(x=>x.tracked)):
+  mxButton('heard','Mark heard','primary',!n)+mxButton('queue','Set to listen','',!n);
+ return `<div class="mx-count" role="status" aria-live="polite"><strong>${n} selected</strong>${stats?'<small>'+esc(stats)+'</small>':''}</div><div class="mx-tools">${mxButton('all','Select all ('+rows.length+')','small',!rows.length||all)}${hasAlbums?mxButton('albums','Albums only','small'):''}${mxButton('clear','Clear','small ghost',!n)}</div><div class="mx-apply">${actions}</div>${mxButton('cancel','Cancel','ghost mx-cancel')}`
+}
+function mxPaint(){
+ if(!mx)return;
+ const area=mxAreas.get(mx.id);
+ for(const el of document.querySelectorAll('.mx-tile')){
+  const row=area?.rows[Number(el.dataset.idx)];
+  el.setAttribute('aria-pressed',String(!!row&&mx.chosen.has(row.key)))
+ }
+ const bar=$('#mx-bar');
+ if(bar)bar.innerHTML=mxBar();
+}
+function mxModify(action,index){
+ const area=mxAreas.get(mx.id),rows=area?.rows||[];
+ switch(action){
+  case 'item':{
+   const row=rows[index];if(!row)return;
+   if(mx.chosen.has(row.key))mx.chosen.delete(row.key);else mx.chosen.set(row.key,row);
+   break;
   }
- }catch(err){notify(err.message)}
+  case 'albums':
+   mx.chosen.clear();
+   for(const row of rows)if(row.c?.representative.kind==='Album')mx.chosen.set(row.key,row);
+   break;
+  case 'all':for(const row of rows)mx.chosen.set(row.key,row);break;
+  case 'clear':mx.chosen.clear();break;
+ }
+}
+function mxArtistChanges(db,sel,follow){
+ if(!follow){
+  const names=new Set(sel.filter(r=>r.tracked).map(r=>r.key)),before=db.trackedArtists.length;
+  db.trackedArtists=db.trackedArtists.filter(r=>!names.has(artistKey(r.name)));
+  return before-db.trackedArtists.length
+ }
+ const added=[];
+ for(const r of sel){
+  if(r.tracked)continue;
+  const a=r.a||{};
+  added.push({name:r.name,state:'Already listening',image:a.image||'',genre:a.genre||genreSuggestions[r.key]||'',
+   appleId:a.source==='apple'?a.id:a.appleId,mbid:a.source==='mb'?a.id:a.mbid,spotifyId:a.source==='spotify'?a.id:a.spotifyId});
+ }
+ if(db.trackedArtists.length+added.length>2000)throw Error('The library can follow up to 2,000 artists. Select fewer artists.');
+ db.trackedArtists=cleanTrackedArtists([...db.trackedArtists,...added]);return added.length
+}
+function mxMusicChanges(db,sel,heard){
+ const byId=new Map(db.entries.map(e=>[e.id,e]));
+ let changed=0;
+ for(const {c} of sel){
+  let updated=false;
+  const targets=c.saved.map(e=>byId.get(e.id));
+  if(targets.some(e=>!e))throw Error('Library changed. Reopen Select.');
+  if(!targets.length){
+   const row=cleanRelease(suggestGenre({...vFindArt(c.representative),id:unique(),status:'To Listen',priority:'Normal priority'}));
+   db.entries.push(row);targets.push(row);updated=true;
+  }
+  for(const e of targets){
+   if(heard){
+    if(!complete(e)){e.status='Listened';e.progress=100;e.history_unknown=!e.listened;updated=true}
+   }else if(e.status!=='To Listen'||e.listened||e.progress){
+    updateStatus(e,'To Listen');e.history_unknown=false;updated=true
+   }
+  }
+  if(updated)changed++;
+ }
+ return changed
+}
+async function mxApply(action){
+ const current=mx;
+ if(!current||!current.chosen.size)return;
+ const sel=[...current.chosen.values()];
+ if(action==='unfollow'&&!confirm('Unfollow '+sel.filter(r=>r.tracked).length+' selected artists in Listen Later? Your saved music will stay in the library.'))return;
+ if(action==='queue'&&sel.some(r=>r.c.saved.some(e=>e.listened||e.progress||complete(e)))&&!confirm('Set these items to To Listen? This resets their progress and listening dates.'))return;
+ const start=current.start;
+ if(start!==localStorage.getItem(STORAGE_KEY)){mx=null;await vRefresh();notify('Library changed. Select your items again.');return}
+ const db=readDatabase();
+ const count=current.artists?mxArtistChanges(db,sel,action==='follow'):mxMusicChanges(db,sel,action==='heard');
+ if(count){
+  commit(db);
+  batchUndo={start,end:localStorage.getItem(STORAGE_KEY),count};
+ }
+ mx=null;await vRefresh();
+ const msg={follow:'artists followed',unfollow:'artists unfollowed',heard:'marked heard',queue:'set to listen'};
+ notify(count?count+' '+msg[action]:'Already up to date.')
+}
+async function mxUndo(){
+ if(!batchUndo)return;
+ const {start,end}=batchUndo;
+ if(localStorage.getItem(STORAGE_KEY)!==end){batchUndo=null;await vRefresh();notify('Library changed. Newer edits were kept.');return}
+ sAuto(end);
+ if(start===null)localStorage.removeItem(STORAGE_KEY);else localStorage.setItem(STORAGE_KEY,start);
+ batchUndo=null;mx=null;await vRefresh();notify('Batch undone.')
+}
+function mxStart(id){
+ const area=mxAreas.get(id);
+ if(!area||!area.rows.length)return;
+ mx={id,context:mxContext(),artists:area.artists,chosen:new Map(),limit:Math.max(72,V.limit||0,V.artistLimit||0),start:localStorage.getItem(STORAGE_KEY)};
+}
+async function mxAction(action,idx){
+ if(action==='undo')return mxUndo();
+ if(action.startsWith('start-')){mxStart(action.slice(6));renderPage();return}
+ if(!mx)return;
+ if(action==='cancel'){mx=null;renderPage();return}
+ if(action==='more'){mx.limit+=96;renderPage();return}
+ if(['heard','queue','follow','unfollow'].includes(action))return mxApply(action);
+ mxModify(action,idx);mxPaint()
+}
+const mxRenderBase=renderPage;
+renderPage=function(){
+ if(mx&&mxContext()!==mx.context)mx=null;
+ mxAreas.clear();
+ const result=mxRenderBase();
+ const content=$('#content');
+ if(!content)return result;
+ if(mx&&!mxAreas.has(mx.id)&&S.page!=='Search')mx=null;
+ document.body.classList.toggle('mx-active',!!mx);
+ if(mx){
+  content.insertAdjacentHTML('beforeend','<div id="mx-bar" role="region" aria-label="Selection actions">'+mxBar()+'</div>');
+ }else if(batchUndo&&['Library','Search','Artists','Studio'].includes(S.page)){
+  if(localStorage.getItem(STORAGE_KEY)!==batchUndo.end)batchUndo=null;
+  else content.insertAdjacentHTML('afterbegin','<div class="mx-undo">'+mxButton('undo','↶ Undo last batch ('+batchUndo.count+')','small')+'</div>');
+ }
+ return result;
+};
+document.addEventListener('click',async ev=>{
+ const b=ev.target.closest('[data-mx]');if(!b||b.disabled)return;
+ ev.preventDefault();
+ try{await mxAction(b.dataset.mx,Number(b.dataset.idx))}catch(err){notify(err.message)}
 });
+document.addEventListener('keydown',ev=>{
+ if(mx&&ev.key==='Escape'&&!modal.open){ev.preventDefault();mx=null;renderPage()}
+});
+
 
 function sNormalize(d){return {format:"listen-later-personal",version:3,studio:sixClean(d.studio),entries:d.entries.map(cleanRelease),projects:d.projects.map(cleanProject),trackedArtists:cleanTrackedArtists(d.trackedArtists),discoveryTree:cleanTree(d.discoveryTree),trash:cleanTrash(d.trash),settings:cleanSettings(d.settings),v5_ignored:Array.isArray(d.v5_ignored)?d.v5_ignored.filter(x=>typeof x==="string").slice(0,10000):[]}}
 
 // Studio uses the existing library IDs. Only user choices are persisted.
-const six={tab:'Collections',artist:'',pick:'',minutes:0,mood:'',period:localDate().slice(0,7),pair:null,radar:[],done:0,failed:[],running:false,stop:false,backups:[],error:'',remote:null};
+const six={tab:'Collections',artist:'',pick:'',minutes:0,mood:'',period:localDate().slice(0,7),radar:[],done:0,failed:[],running:false,stop:false,backups:[],error:'',remote:null};
 const sixTabs=['Collections','Progress','Radar','Shuffle','Rankings','Recap','Backup & sync'];
 function sixClean(v={}){
  const arr=x=>Array.isArray(x)?x:[];
@@ -1426,17 +1693,207 @@ function sOrder(cfg){
  const rows=six.artist?v54SavedViews(artistItems(six.artist).filter(e=>e.kind==='Album')).sort((a,b)=>(order.get(a.id)??Infinity)-(order.get(b.id)??Infinity)||b.rating-a.rating||a.title.localeCompare(b.title)):[];
  return {rows,names}
 }
+
+// V6.1. A tournament tree keeps the best album in each subtree.
+// After a place is awarded, only the winner's path needs another look.
+// Store the original seeds and a bit per pick. Replaying also handles Undo.
+function bracketMax(n){
+ const levels=Math.ceil(Math.log2(n));
+ return n*levels-2**levels+1;
+}
+function bracketPlay(ids,votes=''){
+ const n=ids.length;
+ if(n<2||new Set(ids).size!==n||typeof votes!=='string'||/[^01]/.test(votes))throw Error('Invalid bracket.');
+ let seeds=[1,2];
+ while(seeds.length<n){
+  const sum=2*seeds.length+1;
+  seeds=seeds.flatMap(i=>[i,sum-i]);
+ }
+ const size=seeds.length,tree=Array(2*size).fill(null);
+ const places=[],origin=new Map(),first=[],matches=[];
+ seeds.forEach((seed,i)=>{
+  if(seed<=n){tree[size+i]=ids[seed-1];origin.set(ids[seed-1],size+i)}
+ });
+ let pos=0;
+ function settle(node){
+  const left=tree[node*2],right=tree[node*2+1];
+  if(left==null||right==null){tree[node]=left??right;return true}
+  if(pos===votes.length)return false;
+  const win=votes[pos++]==='0'?left:right;
+  tree[node]=win;
+  matches.push({left,right,win,place:places.length+1});
+  return true;
+ }
+ function state(node){
+  if(pos!==votes.length)throw Error('Too many picks for this bracket.');
+  return {size,places,tree:first.length?first:tree,matches,node,
+   pair:node?[tree[2*node],tree[2*node+1]]:null};
+ }
+ for(let start=size/2;start>=1;start/=2){
+  for(let node=start;node<start*2;node++)if(!settle(node))return state(node);
+ }
+ first.push(...tree);
+ while(tree[1]!=null){
+  const id=tree[1];places.push(id);
+  let leaf=origin.get(id);tree[leaf]=null;
+  for(let node=leaf>>1;node;node>>=1)if(!settle(node))return state(node);
+ }
+ return state(0);
+}
+const bracketKey=()=> 'listen-later-bracket-v1:'+six.artist;
+function bracketRead(){
+ const raw=localStorage.getItem(bracketKey());
+ if(!raw)return null;
+ try{
+  const d=JSON.parse(raw);
+  if(!Array.isArray(d.ids)||d.ids.length<2||d.ids.length>10000||d.ids.some(x=>typeof x!=='string'||!x)||new Set(d.ids).size!==d.ids.length||typeof d.votes!=='string'||/[^01]/.test(d.votes)||d.votes.length>bracketMax(d.ids.length))throw Error();
+  return d;
+ }catch{return {invalid:true}}
+}
+function bracketWrite(d){
+ try{localStorage.setItem(bracketKey(),JSON.stringify(d))}
+ catch{throw Error('Browser storage is full. Free up storage to save your next pick.')}
+}
+const bracketEsc=e=>esc([e.title,e.edition].filter(Boolean).join(' · '));
+const bracketInfo=e=>[e.release?.slice(0,4),e.edition,e.track_count?e.track_count+' tracks':''].filter(Boolean).join(' · ');
+function bracketRound(start){
+ return start===1?'Final':start===2?'Semifinals':start===4?'Quarterfinals':'Round of '+(start*2)
+}
+function bracketDiagram(play,byId){
+ const {size,tree}=play;
+ // Blank slots on the first level are byes. A later blank is a pending winner.
+ const lines=[];
+ for(let start=size/2;start>=1;start/=2){
+  const games=[];
+  for(let i=start;i<2*start;i++){
+   const slot=k=>{
+    const e=byId.get(tree[k]),won=e&&tree[i]===e.id;
+    return `<span class="${won?'br-win':e?'':'br-empty'}">${won?'✓ ':''}${e?bracketEsc(e):k>=size?'Bye':'Pending'}</span>`;
+   };
+   games.push(`<div class="br-node"><div class="br-game ${!play.places.length&&i===play.node?'br-current':''}">${slot(i*2)}${slot(i*2+1)}</div></div>`)
+  }
+  lines.push(`<div class="br-round"><b>${bracketRound(start)}</b><div>${games.join('')}</div></div>`)
+ }
+ return `<details class="br-details"><summary>First-place bracket</summary><div class="br-tree" tabindex="0" aria-label="First-place matchups">${lines.join('')}</div></details>`
+}
+function bracketResults(ids,byId){
+ return `<ol class="br-results">${ids.map((id,i)=>{
+  const e=byId.get(id);
+  return `<li><b>${i+1}</b>${vart(e,'thumb')}<div><strong>${esc(e.title)}</strong><small>${esc(bracketInfo(e))}</small></div></li>`
+ }).join('')}</ol>`
+}
+function bracketIntro(rows){
+ const countHeard=rows.filter(complete).length;
+ if(rows.length<2)return '<p class="v5-note">Save a second album by this artist to start a bracket.</p>';
+ return `<div class="br-setup">
+ <div class="br-title"><div><h3>Head-to-head bracket</h3><p>Pick a favorite in each matchup. After the final, keep choosing until every album has a spot.</p></div>
+ ${sbtn('br-start','Start bracket','','primary')}</div>
+ <details class="br-details"><summary>Choose albums <span id="br-count">${rows.length} selected</span></summary>
+ <div class="v5-actions">${sbtn('br-all','Select all','','small')+sbtn('br-heard','Heard only ('+countHeard+')','','small')}</div>
+ <div class="br-choices">${rows.map(e=>`<label><input type="checkbox" class="br-entry" value="${attr(e.id)}" checked><span>${esc(e.title)}<small>${esc([bracketInfo(e),complete(e)?'Heard':e.status].filter(Boolean).join(' · '))}</small></span></label>`).join('')}</div>
+ <p>Albums you leave out keep their current positions.</p></details>
+ <p id="br-estimate">${bracketEstimate(rows.length)}</p></div>`
+}
+function bracketEstimate(n){
+ return n<2?'Choose at least two albums.':n+' albums · up to '+bracketMax(n)+(n===2?' pick':' picks')+' · progress saved on this browser'
+}
+function bracketCount(){
+ const n=document.querySelectorAll('.br-entry:checked').length;
+ $('#br-count').textContent=n+' selected';
+ $('#br-estimate').textContent=bracketEstimate(n);
+ document.querySelector('[data-six="br-start"]').disabled=n<2;
+}
+function bracketScreen(d,rows){
+ const byId=new Map(rows.map(e=>[e.id,e]));
+ const discard=sbtn('br-discard','Discard bracket','','ghost small');
+ let play;
+ if(!d.invalid&&d.ids.every(id=>byId.has(id)))try{play=bracketPlay(d.ids,d.votes)}catch{}
+ if(!play)return sPanel('Bracket unavailable','An album is missing or this draft could not be read. Your saved ranking is unchanged.',discard);
+ const {places,pair,matches,node}=play,n=d.ids.length,placed=places.length,done=!pair;
+ const undo=d.votes?sbtn('br-undo','↶ Undo pick','','small'):'';
+ const info=done?'Full ranking':placed?'Playing for #'+(placed+1):bracketRound(2**Math.floor(Math.log2(node)));
+ const sub=done?'Review all '+n+' albums. Saving updates the order and keeps your ratings.':placed?'Choose the album you prefer. Earlier winners keep their spots.':'Pick your favorite. The winner moves on, and every album gets ranked.';
+ const card=(id,side)=>{
+  const e=byId.get(id);
+  return `<button type="button" data-six="br-pick" data-val="${side}" aria-label="Choose ${bracketEsc(e)}">${vart(e)}<strong>${esc(e.title)}</strong><small>${esc(bracketInfo(e))}</small><span><kbd>${side+1}</kbd> Choose</span></button>`;
+ };
+ const controls=`<div class="v5-actions br-moves">${undo}${discard}</div>`;
+ const saved=`<div class="br-status"><span>${placed?placed+' of '+n+' ranked':'Match '+(matches.length+1)+' of '+(n-1)+' for #1'}</span><span>${matches.length} ${matches.length===1?'pick':'picks'} · saved on this browser</span></div>`;
+ const log=matches.length?`<details class="br-details"><summary>Match history (${matches.length})</summary><div class="br-history">${matches.map(({left,right,win,place})=>`<p><small>For #${place}</small> <strong>${bracketEsc(byId.get(win))}</strong> over ${bracketEsc(byId.get(win===left?right:left))}</p>`).reverse().join('')}</div></details>`:'';
+ const completed=done?`<div class="br-winner">${vart(byId.get(places[0]),'thumb')}<div><small>YOUR #1</small><h3>${bracketEsc(byId.get(places[0]))}</h3></div>${sbtn('br-save','Save ranking','','primary')}</div>`:'';
+ const track=`<div class="br-track" aria-hidden="true"><i style="width:${100*(done?1:matches.length/bracketMax(n))}%"></i></div>`;
+ return `<section class="six-panel br-run" id="br-run" tabindex="-1" data-turn="${d.votes.length}" data-picks="${d.votes}">
+ <div class="br-kicker">${esc(six.artist)} · ALBUM BRACKET</div>
+ <div aria-live="polite" aria-atomic="true"><h2>${esc(info)}</h2><p class="v5-note">${sub}</p>${saved}<span class="br-read">${pair?pair.map(id=>bracketEsc(byId.get(id))).join(' or '):'Finished'}</span></div>
+ ${track}${done?completed:`<div class="br-duel">${card(pair[0],0)}<b>VS</b>${card(pair[1],1)}</div>`}
+ ${controls}
+ ${placed?`<h3 class="br-list-title">${done?'Final order':'Ranked so far'}</h3>${bracketResults(places,byId)}`:''}
+ ${done&&n>5?sbtn('br-save','Save ranking','','primary'):''}
+ ${bracketDiagram(play,byId)}${log}</section>`
+}
 function sRanks(cfg){
  const {rows,names}=sOrder(cfg);
  if(!rows.length)return vempty('Save some albums first','Add albums on an artist page to start ranking them.');
- const pair=six.pair?.map(id=>rows.find(e=>e.id===id));
- return sPanel('Album rankings','Drag an album or use the arrows. A head-to-head win moves the winner above the other album if needed. Ratings stay unchanged.',`<div class="six-fields">${sselect('Artist','rankArtist',names,six.artist)}</div>${rows.length>1?sbtn('compare','Head-to-head','','primary'):''}${pair?.every(Boolean)?`<div class="six-duel">${pair.map(e=>`<button data-six="win" data-val="${attr(e.id)}">${vart(e)}<b>${esc(e.title)}</b><small>${esc(e.edition)} · Choose winner</small></button>`).join('')}</div>`:''}`)+rows.map((e,i)=>`<div class="six-row" draggable="true" data-rank="${i}"><b>${i+1}</b>${vart(e,'thumb')}<div><strong>${esc(e.title)}</strong><p>${esc([e.release.slice(0,4),e.edition,e.track_count?e.track_count+' tracks':'',complete(e)?'Heard':'Queued'].filter(Boolean).join(' · '))}</p></div><span>${i?sbtn('up','↑',i,'small'):''}${i<rows.length-1?sbtn('down','↓',i,'small'):''}</span></div>`).join('')
+ const draft=bracketRead();
+ const select=`<div class="six-fields">${sselect('Artist','rankArtist',names,six.artist)}</div>`;
+ if(draft)return `<div class="br-switch">${select}</div>`+bracketScreen(draft,rows);
+ return sPanel('Album rankings','Reorder albums with the arrows or drag them. Your ratings stay the same.',select+bracketIntro(rows))+rows.map((e,i)=>`<div class="six-row" draggable="true" data-rank="${i}"><b>${i+1}</b>${vart(e,'thumb')}<div><strong>${esc(e.title)}</strong><p>${esc([bracketInfo(e),complete(e)?'Heard':e.status].filter(Boolean).join(' · '))}</p></div><span>${i?sbtn('up','↑',i,'small'):''}${i<rows.length-1?sbtn('down','↓',i,'small'):''}</span></div>`).join('')
 }
+function bracketRender(){
+ const expanded=[...document.querySelectorAll('.br-run details')].map(el=>el.open);
+ renderPage();
+ const panel=$('#br-run');
+ if(!panel)return;
+ panel.querySelectorAll('details').forEach((el,i)=>el.open=!!expanded[i]);
+ panel.focus({preventScroll:true});
+ if(panel.getBoundingClientRect().top<0||panel.getBoundingClientRect().top>120)panel.scrollIntoView({block:'start',behavior:'instant'});
+}
+async function bracketAction(k,v,db){
+ const {rows}=sOrder(db.studio),d=bracketRead();
+ if(k==='br-heard'||k==='br-all'){
+  const heard=new Set(rows.filter(complete).map(e=>e.id));
+  document.querySelectorAll('.br-entry').forEach(box=>box.checked=k==='br-all'||heard.has(box.value));
+  bracketCount();return;
+ }
+ if(k==='br-start'){
+  if(d)return bracketRender();
+  const ids=[...document.querySelectorAll('.br-entry:checked')].map(box=>box.value);
+  if(ids.length<2)throw Error('Choose at least two albums.');
+  bracketWrite({ids,votes:''});return bracketRender();
+ }
+ if(!d)return renderPage();
+ if(k==='br-discard'){
+  if(d.votes&&!confirm('Discard this bracket? Your saved ranking stays the same.'))return;
+  localStorage.removeItem(bracketKey());return renderPage()
+ }
+ const panel=$('#br-run');
+ if(d.invalid||!panel||panel.dataset.picks!==d.votes)return bracketRender();
+ if(k==='br-undo'){
+  d.votes=d.votes.slice(0,-1);bracketWrite(d);return bracketRender();
+ }
+ const play=bracketPlay(d.ids,d.votes);
+ if(k==='br-pick'&&play.pair&&(v==='0'||v==='1')){
+  d.votes+=v;bracketWrite(d);return bracketRender();
+ }
+ if(k==='br-save'&&!play.pair){
+  const chosen=new Set(d.ids);let i=0;
+  const ids=rows.map(e=>chosen.has(e.id)?play.places[i++]:e.id);
+  if(i!==d.ids.length)throw Error('Your albums changed. Reopen Rankings to check the bracket.');
+  db.studio.ranks=db.studio.ranks.filter(r=>r.name!==six.artist);
+  db.studio.ranks.push({name:six.artist,ids});
+  commit(db);localStorage.removeItem(bracketKey());await vRefresh();notify('Saved your ranking for '+six.artist+'.');
+ }
+}
+document.addEventListener('change',ev=>{if(ev.target.classList.contains('br-entry'))bracketCount()});
+document.addEventListener('keydown',ev=>{
+ if(ev.repeat||ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey||!['1','2'].includes(ev.key)||modal.open||ev.target.closest('input,textarea,select,[contenteditable]'))return;
+ const btn=document.querySelector('#br-run [data-six="br-pick"][data-val="'+(Number(ev.key)-1)+'"]');
+ if(btn){ev.preventDefault();btn.click()}
+});
 function sMove(cfg,from,to){
  const {rows}=sOrder(cfg);if(!rows[from]||!rows[to])return;
  rows.splice(to,0,rows.splice(from,1)[0]);cfg.ranks=cfg.ranks.filter(r=>r.name!==six.artist);cfg.ranks.push({name:six.artist,ids:rows.map(e=>e.id)});
 }
-function sPair(rows){let a=Math.floor(Math.random()*rows.length),b=(a+1+Math.floor(Math.random()*(rows.length-1)))%rows.length;return [rows[a].id,rows[b].id]}
 function sRecap(){
  const all=v54SavedViews(S.entries).filter(complete),day=e=>e.listened&&Number.isFinite(Date.parse(e.listened))?localDate(new Date(e.listened)):'';
  const dated=all.filter(day),periods=[...new Set([localDate(),...dated.map(day)].flatMap(d=>[d.slice(0,7),d.slice(0,4)]))].sort().reverse();
@@ -1449,7 +1906,7 @@ function sRecap(){
 
 function sRadar(){
  const groups=v52Groups(six.radar,true).filter(g=>!g.saved.length).sort((a,b)=>b.representative.release.localeCompare(a.representative.release));
- return sPanel('Release radar','Check followed artists for unsaved releases from the last 90 days. Apple Music US can omit releases. Ambiguous artist matches are skipped.',`<div class="v5-actions">${six.running?sbtn('stop','Stop after this artist'):sbtn('scan','Check '+S.trackedArtists.length+' artists','','primary')}<span>${six.done} checked · ${groups.length} new titles</span></div>${six.failed.length?'<p>Could not verify or load: '+esc(six.failed.join(', '))+'</p>':''}`)+(groups.length?v52Grid(groups,'compact'):'')
+ return sPanel('Release radar','Press Check to look for unsaved releases from the last 90 days. Checks run manually. Apple Music US can omit releases. Ambiguous artist matches are skipped.',`<div class="v5-actions">${six.running?sbtn('stop','Stop after this artist'):sbtn('scan','Check '+S.trackedArtists.length+' artists','','primary')}<span>${six.done} checked · ${groups.length} new titles</span></div>${six.failed.length?'<p>Could not verify or load: '+esc(six.failed.join(', '))+'</p>':''}`)+(groups.length?mxMusic('radar',groups,()=>v52Grid(groups,'compact')):'')
 }
 async function sScan(){
  if(six.running)return;
@@ -1504,7 +1961,7 @@ async function sReplace(data){
  if(!confirm('Replace this device’s library with '+db.entries.length+' items and '+db.projects.length+' projects? The current library will be backed up first.'))return;
  if(old)await sSnapshots(old,'Before restore');
  if(localStorage.getItem(STORAGE_KEY)!==old)throw Error('Library changed. Retry the restore.');
- commit(db,true);batchUndo=null;six.remote=null;six.pair=null;six.open=null;six.radar=[];S.me=await api('me');await load();render();notify('Library restored')
+ commit(db,true);batchUndo=null;six.remote=null;six.open=null;six.radar=[];S.me=await api('me');await load();render();notify('Library restored')
 }
 function sDecode(d){
  if(d?.format!=='listen-later-personal'||!Array.isArray(d.entries)||!Array.isArray(d.projects)||d.entries.some(e=>!e?.id)||new Set(d.entries.map(e=>e.id)).size!==d.entries.length)throw Error('Choose a complete Listen Later backup with unique IDs.');
@@ -1539,9 +1996,10 @@ async function sRequest(body){
 }
 async function sAct(k,v){
  const db=readDatabase(),cfg=db.studio||sixClean();db.studio=cfg;
+ if(k.startsWith("br-"))return bracketAction(k,v,db);
  switch(k){
  case 'tab':six.tab=v;if(v==='Backup & sync')try{await sSnapshots()}catch{six.error='Browser backup storage unavailable. Export JSON to save a copy.'}return vgo('Studio');
- case 'rank':if(!artistItems(v).some(e=>e.kind==='Album'))return notify('Save albums by this artist before ranking them.');six.artist=v;six.pair=null;return sAct('tab','Rankings');
+ case 'rank':if(!artistItems(v).some(e=>e.kind==='Album'))return notify('Save albums by this artist before ranking them.');six.artist=v;return sAct('tab','Rankings');
  case 'artist':return vOpenArtist(v);
  case 'scan':return sScan();
  case 'stop':six.stop=true;return notify('Stopping after current lookup');
@@ -1556,10 +2014,6 @@ async function sAct(k,v){
  case 'shuffle':{
  six.minutes=+sval('minutes');six.mood=sval('vibe');const pool=sPool(),choices=pool.length>1?pool.filter(e=>e.id!==six.pick):pool;
  six.pick=choices[Math.floor(Math.random()*choices.length)]?.id;return renderPage()}
- case 'compare':six.pair=sPair(sOrder(cfg).rows);return renderPage();
- case 'win':{
- const {rows}=sOrder(cfg),i=rows.findIndex(e=>e.id===v),j=rows.findIndex(e=>e.id===six.pair.find(x=>x!==v));
- sMove(cfg,i,Math.min(i,j));six.pair=null;notify('Ranking saved');break}
  case 'up':case 'down':case 'move':{const [i,j]=String(v).split(',').map(Number);sMove(cfg,i,k==='move'?j:i+(k==='up'?-1:1));break}
  case 'snapshot':await sSnapshots(JSON.stringify(db),'Manual');return renderPage();
  case 'restore':return sReplace(JSON.parse(six.backups.find(x=>x.id===+v).raw));
@@ -1576,7 +2030,7 @@ document.addEventListener('click',async ev=>{
 document.addEventListener('change',async ev=>{
  const t=ev.target;
  if(t.id==='s-period'){six.period=t.value;renderPage()}
- if(t.id==='s-rankArtist'){six.artist=t.value;six.pair=null;renderPage()}
+ if(t.id==='s-rankArtist'){six.artist=t.value;renderPage()}
  if(t.id==='s-file'&&t.files[0])try{await sReplace(JSON.parse(await t.files[0].text()))}catch(e){notify(e.message)}finally{t.value=''}
 });
 let sDrag=null;
